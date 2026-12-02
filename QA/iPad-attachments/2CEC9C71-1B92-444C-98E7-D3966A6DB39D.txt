@@ -1,0 +1,91 @@
+Application, 0x10847d540, pid: 10763, label: 'Sweet Factory' <App element pid: 10763>
+  Window (Main), 0x10847d900, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4415012864.4>
+    Other, 0x10847d680, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4458559488.6>
+    Other, 0x10847db80, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4459736320.7>
+      Other, 0x10847de00, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4459737600.9>
+        Other, 0x10847df40, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4415031808.11>
+          Other, 0x10847e1c0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4462229568.12>
+            Other, 0x10847dcc0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4458548224.13>
+              Other, 0x10847e300, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4459497984.14>
+                Other, 0x10847e580, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4416430592.16>
+                  Other, 0x10847e800, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4415034368.18>
+                    Other, 0x10847e6c0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4751361440.23>
+                      Other, 0x10847e940, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4751361920.28>
+                        Other, 0x10847ea80, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4459640832.29>
+                          NavigationBar, 0x10847ed00, {{0.0, 32.0}, {1032.0, 54.0}}, identifier: '_TtGC7SwiftUI32NavigationStackHosting' <AX element pid: 10763, elementOrHash.elementID: 4459526400.30>
+                          Other, 0x10847ebc0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4416185088.31>
+                            Other, 0x10847ee40, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4459597312.33>
+                              Other, 0x10847ef80, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4469161984.35>
+                                Other, 0x10847f200, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4751369760.36>
+                                  ScrollView, 0x10847f0c0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4458613760.37>
+                                    Other, 0x10847f340, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4416184192.38>
+                                      Other, 0x10847f5c0, {{0.0, 0.0}, {1032.0, 116.0}} <AX element pid: 10763, elementOrHash.elementID: 4416190016.42>
+                                    Other, 0x10847f700, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4416183744.39>
+                                    Other, 0x10847f480, {{0.0, 86.0}, {1032.0, 1266.0}} <AX element pid: 10763, elementOrHash.elementID: 4469501184.40>
+                                      StaticText, 0x10847f840, {{32.0, 118.0}, {237.5, 41.0}}, label: 'Sweet Factory' <AX element pid: 10763, elementOrHash.elementID: 4751361600.43>
+                                      Button, 0x10847fac0, {{949.0, 118.0}, {51.0, 46.0}}, identifier: 'slider.horizontal.3', label: 'Réglages' <AX element pid: 10763, elementOrHash.elementID: 4751362080.44>
+                                      StaticText, 0x10847fc00, {{32.0, 165.0}, {250.5, 18.0}}, label: 'Une douceur qui grandit chaque jour' <AX element pid: 10763, elementOrHash.elementID: 4751361760.45>
+                                      Image, 0x10847f980, {{49.5, 222.5}, {17.0, 17.0}}, identifier: 'circle.fill', label: 'Cercle' <AX element pid: 10763, elementOrHash.elementID: 4751362240.46>
+                                      StaticText, 0x10847fd40, {{76.0, 223.8}, {104.5, 14.5}}, label: 'Pièces de l’atelier' <AX element pid: 10763, elementOrHash.elementID: 4751362400.47>
+                                      Image, 0x10847fe80, {{539.5, 223.5}, {18.0, 15.5}}, identifier: 'leaf.fill', label: 'Feuille' <AX element pid: 10763, elementOrHash.elementID: 4751362720.48>
+                                      StaticText, 0x10847cc80, {{567.0, 223.8}, {90.0, 14.5}}, label: 'Pièces / minute' <AX element pid: 10763, elementOrHash.elementID: 4751362880.49>
+                                      StaticText, 0x10847c8c0, {{48.0, 249.0}, {52.0, 33.5}}, label: '128' <AX element pid: 10763, elementOrHash.elementID: 4751362560.50>
+                                      StaticText, 0x109bd4000, {{538.0, 248.2}, {37.5, 33.5}}, label: '33' <AX element pid: 10763, elementOrHash.elementID: 4751363040.51>
+                                      StaticText, 0x109bd4140, {{53.0, 344.5}, {214.0, 14.5}}, label: 'L’ATELIER DES DOUCEURS' <AX element pid: 10763, elementOrHash.elementID: 4751363360.52>
+                                      StaticText, 0x109bd4280, {{908.0, 344.5}, {62.0, 14.5}}, label: 'En marche' <AX element pid: 10763, elementOrHash.elementID: 4751363520.53>
+                                      Image, 0x109bd43c0, {{473.0, 388.5}, {11.5, 11.5}}, identifier: 'sparkle', label: 'Votre convoyeur de douceurs est en marche' <AX element pid: 10763, elementOrHash.elementID: 4751364800.54>
+                                      Image, 0x109bd4500, {{799.5, 390.5}, {27.0, 27.0}}, identifier: 'sparkle', label: 'Votre convoyeur de douceurs est en marche' <AX element pid: 10763, elementOrHash.elementID: 4751364640.55>
+                                      Image, 0x109bd4640, {{349.0, 469.0}, {16.5, 16.5}}, identifier: 'sparkle', label: 'Votre convoyeur de douceurs est en marche' <AX element pid: 10763, elementOrHash.elementID: 4751363680.56>
+                                      StaticText, 0x109bd4780, {{442.6, 469.6}, {62.7, 67.7}}, label: 'Votre convoyeur de douceurs est en marche' <AX element pid: 10763, elementOrHash.elementID: 4751364000.57>
+                                      StaticText, 0x109bd48c0, {{501.4, 468.5}, {65.3, 69.9}}, label: 'Votre convoyeur de douceurs est en marche' <AX element pid: 10763, elementOrHash.elementID: 4751364160.58>
+                                      StaticText, 0x109bd4a00, {{562.6, 469.6}, {62.7, 67.7}}, label: 'Votre convoyeur de douceurs est en marche' <AX element pid: 10763, elementOrHash.elementID: 4751364320.59>
+                                      Image, 0x109bd4b40, {{343.5, 527.0}, {27.5, 25.5}}, identifier: 'heart.fill', label: 'Votre convoyeur de douceurs est en marche' <AX element pid: 10763, elementOrHash.elementID: 4751363840.60>
+                                      Image, 0x109bd4c80, {{671.5, 529.5}, {43.0, 46.0}}, identifier: 'shippingbox.fill', label: 'Votre convoyeur de douceurs est en marche' <AX element pid: 10763, elementOrHash.elementID: 4751364480.61>
+                                      StaticText, 0x109bd4dc0, {{52.0, 673.0}, {311.5, 20.5}}, label: 'Les bonnes choses prennent du temps.' <AX element pid: 10763, elementOrHash.elementID: 4751364960.62>
+                                      StaticText, 0x109bd4f00, {{52.0, 697.5}, {220.5, 14.5}}, label: 'Votre atelier travaille en votre absence.' <AX element pid: 10763, elementOrHash.elementID: 4751365120.63>
+                                      StaticText, 0x109bd5040, {{32.0, 752.0}, {231.5, 26.5}}, label: 'Chaînes de production' <AX element pid: 10763, elementOrHash.elementID: 4751365280.64>
+                                      Button, 0x109bd5180, {{977.0, 754.0}, {23.0, 23.0}}, identifier: 'questionmark.circle', label: 'Comment jouer' <AX element pid: 10763, elementOrHash.elementID: 4751365440.65>
+                                      Other, 0x109bd52c0, {{50.0, 816.5}, {276.0, 121.5}} <AX element pid: 10763, elementOrHash.elementID: 4751367360.66>
+                                        StaticText, 0x109bd5400, {{50.0, 816.5}, {42.0, 44.5}}, label: '🍬' <AX element pid: 10763, elementOrHash.elementID: 4751365600.78>
+                                        StaticText, 0x109bd5540, {{100.0, 819.2}, {50.0, 14.5}}, label: 'Chaîne 1' <AX element pid: 10763, elementOrHash.elementID: 4751365760.79>
+                                        StaticText, 0x109bd5680, {{100.0, 837.8}, {175.5, 20.5}}, label: 'Gelée de fruits rouges' <AX element pid: 10763, elementOrHash.elementID: 4751365920.80>
+                                        Image, 0x109bd57c0, {{301.5, 829.5}, {23.0, 18.5}}, identifier: 'gearshape.2.fill', label: 'Avancé' <AX element pid: 10763, elementOrHash.elementID: 4751366080.81>
+                                        StaticText, 0x109bd5900, {{50.0, 873.0}, {47.5, 14.5}}, label: 'Cuisson' <AX element pid: 10763, elementOrHash.elementID: 4751366240.82>
+                                        StaticText, 0x109bd5a40, {{312.0, 873.0}, {14.0, 14.5}}, label: '4s' <AX element pid: 10763, elementOrHash.elementID: 4751366400.83>
+                                        ProgressIndicator, 0x109bd5b80, {{50.0, 899.5}, {276.0, 4.0}}, value: 59 % <AX element pid: 10763, elementOrHash.elementID: 4751366720.84>
+                                          ProgressIndicator, 0x109bd5cc0, {{50.0, 889.5}, {276.0, 24.0}}, value: 59 % <AX element pid: 10763, elementOrHash.elementID: 4469498624.89>
+                                        Button, 0x109bd5e00, {{50.0, 919.5}, {276.0, 18.5}}, label: 'Changer de recette' <AX element pid: 10763, elementOrHash.elementID: 4751367200.85>
+                                          StaticText, 0x109bd5f40, {{50.0, 919.8}, {138.0, 18.0}}, label: 'Changer de recette' <AX element pid: 10763, elementOrHash.elementID: 4751366880.90>
+                                          Image, 0x109bd6080, {{307.5, 921.0}, {18.5, 15.5}}, identifier: 'arrow.triangle.2.circlepath', label: 'Synchronisation' <AX element pid: 10763, elementOrHash.elementID: 4751367040.91>
+                                      StaticText, 0x109bd61c0, {{32.0, 976.5}, {108.0, 26.5}}, label: 'En réserve' <AX element pid: 10763, elementOrHash.elementID: 4751367520.67>
+                                      Button, 0x109bd6300, {{929.0, 981.0}, {71.0, 18.0}}, label: 'Fusionner' <AX element pid: 10763, elementOrHash.elementID: 4751367680.68>
+                                      Other, 0x109bd6440, {{43.3, 1032.2}, {67.0, 97.5}} <AX element pid: 10763, elementOrHash.elementID: 4751368320.69>
+                                        StaticText, 0x109bd6580, {{58.8, 1032.2}, {36.0, 38.5}}, label: '🍬' <AX element pid: 10763, elementOrHash.elementID: 4751367840.86>
+                                        StaticText, 0x109bd66c0, {{72.8, 1076.8}, {8.0, 20.5}}, label: '1' <AX element pid: 10763, elementOrHash.elementID: 4751368000.87>
+                                        StaticText, 0x109bd6800, {{43.3, 1103.2}, {67.0, 26.5}}, label: 'Gelée de fruits rouges' <AX element pid: 10763, elementOrHash.elementID: 4751368160.88>
+                                      Image, 0x109bd6940, {{54.0, 1182.0}, {21.5, 18.0}}, identifier: 'calendar.badge.clock', label: 'Date Et Heure' <AX element pid: 10763, elementOrHash.elementID: 4751368480.70>
+                                      StaticText, 0x109bd6a80, {{81.0, 1179.0}, {189.5, 24.0}}, label: 'Semaine gourmande' <AX element pid: 10763, elementOrHash.elementID: 4751368640.71>
+                                      StaticText, 0x109bd6bc0, {{880.0, 1183.8}, {100.0, 14.5}}, label: 'Le mois prochain' <AX element pid: 10763, elementOrHash.elementID: 4751368800.72>
+                                      StaticText, 0x109bd6d00, {{52.0, 1215.0}, {444.0, 18.0}}, label: 'Un nouveau défi de collection du 1er au 7 de chaque mois (UTC).' <AX element pid: 10763, elementOrHash.elementID: 4751368960.73>
+                                      StaticText, 0x109bd6e40, {{52.0, 1245.0}, {48.5, 20.5}}, label: 'Début' <AX element pid: 10763, elementOrHash.elementID: 4751369120.74>
+                                      StaticText, 0x109bd6f80, {{108.5, 1245.0}, {139.0, 20.5}}, label: '1 décembre 2026' <AX element pid: 10763, elementOrHash.elementID: 4751369280.75>
+                                      StaticText, 0x109bd70c0, {{32.0, 1305.5}, {442.0, 14.5}}, label: 'Les pièces restent dans le jeu et servent aux améliorations et aux décorations.' <AX element pid: 10763, elementOrHash.elementID: 4751369440.76>
+                                    Other, 0x109bd7200, {{999.0, 86.0}, {30.0, 1258.0}}, label: 'Barre de défilement verticale, 1 page', value: 0 % <AX element pid: 10763, elementOrHash.elementID: 4459600896.41>
+                                      Other, 0x109bd7340, {{1026.0, 93.0}, {3.0, 1248.0}} <AX element pid: 10763, elementOrHash.elementID: 4416189120.77>
+                                    Other, 0x109bd7480, {{999.0, 86.0}, {30.0, 1258.0}}, label: 'Barre de défilement verticale, 1 page', value: 0 % <AX element pid: 10763, elementOrHash.elementID: 4459600896.41>
+                                      Other, 0x109bd75c0, {{1026.0, 93.0}, {3.0, 1248.0}} <AX element pid: 10763, elementOrHash.elementID: 4416189120.77>
+                          Toolbar, 0x109bd7700, {{0.0, 0.0}, {1032.0, 1376.0}}, identifier: 'Toolbar', label: 'Barre d’outils' <AX element pid: 10763, elementOrHash.elementID: 4459641344.32>
+                            Other, 0x109bd7840, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4469503744.34>
+              Other, 0x109bd7980, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4415017984.15>
+                Other, 0x109bd7ac0, {{0.0, 32.0}, {1032.0, 44.0}} <AX element pid: 10763, elementOrHash.elementID: 4458692608.17>
+                  Button, 0x109bd7c00, {{288.8, 36.0}, {82.5, 36.0}}, identifier: 'building.2.fill', label: 'Atelier', Selected <AX element pid: 10763, elementOrHash.elementID: 4459522560.19>
+                    Button, 0x109bd7d40, {{288.8, 36.0}, {82.5, 36.0}}, identifier: 'building.2.fill', label: 'Atelier', Selected <AX element pid: 10763, elementOrHash.elementID: 4459660800.24>
+                  Button, 0x109bd7e80, {{371.2, 36.0}, {139.5, 36.0}}, identifier: 'point.3.connected.trianglepath.dotted', label: 'Améliorations' <AX element pid: 10763, elementOrHash.elementID: 4459523328.20>
+                    Button, 0x109bdc000, {{371.2, 36.0}, {139.5, 36.0}}, identifier: 'point.3.connected.trianglepath.dotted', label: 'Améliorations' <AX element pid: 10763, elementOrHash.elementID: 4459663360.25>
+                  Button, 0x109bdc140, {{510.8, 36.0}, {131.0, 36.0}}, identifier: 'shippingbox.fill', label: 'Commandes' <AX element pid: 10763, elementOrHash.elementID: 4459524096.21>
+                    Button, 0x109bdc280, {{510.8, 36.0}, {131.0, 36.0}}, identifier: 'shippingbox.fill', label: 'Commandes' <AX element pid: 10763, elementOrHash.elementID: 4459665920.26>
+                  Button, 0x109bdc3c0, {{641.8, 36.0}, {101.5, 36.0}}, identifier: 'book.closed.fill', label: 'Recettes' <AX element pid: 10763, elementOrHash.elementID: 4459524864.22>
+                    Button, 0x109bdc500, {{641.8, 36.0}, {101.5, 36.0}}, identifier: 'book.closed.fill', label: 'Recettes' <AX element pid: 10763, elementOrHash.elementID: 4459668480.27>
+  Window, 0x109bdc640, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4471078912.5>
+    Other, 0x109bdc780, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4459595776.8>
+      Other, 0x109bdc8c0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 10763, elementOrHash.elementID: 4459602432.10>

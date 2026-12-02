@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "filename": "Factory.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "size": "1024x1024"
+    }
+  ],
+  "info": {
+    "author": "Petal Atelier 47",
+    "version": 1
+  }
+}

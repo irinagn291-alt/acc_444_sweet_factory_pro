@@ -1,0 +1,77 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "10BA2219-13B7-4AD8-B450-C665A357A641",
+        "deviceName" : "GF isolated manual-qa 12e89ee00bd04ab89e4b4dd19196fe71 iPhone 18 Pro",
+        "modelName" : "iPhone 18 Pro",
+        "osBuildNumber" : "24B8117",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 3,
+      "passedTests" : 17,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "PetalWorks · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 3,
+  "finishTime" : 1796175026.991,
+  "passedTests" : 17,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796174587.623,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "XCTAssertTrue failed",
+      "targetName" : "SyrupChecks",
+      "testIdentifier" : 3,
+      "testIdentifierString" : "Yx/testBrandInExport()",
+      "testIdentifierURL" : "test://com.apple.xcode/PetalWorks/SyrupChecks/Yx/testBrandInExport",
+      "testName" : "testBrandInExport()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed",
+      "targetName" : "SyrupChecks",
+      "testIdentifier" : 7,
+      "testIdentifierString" : "Yx/testFirstLaunchOnboarding()",
+      "testIdentifierURL" : "test://com.apple.xcode/PetalWorks/SyrupChecks/Yx/testFirstLaunchOnboarding",
+      "testName" : "testFirstLaunchOnboarding()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed - Could not reach \"belt-17\" Button",
+      "targetName" : "SyrupChecks",
+      "testIdentifier" : 10,
+      "testIdentifierString" : "Yx/testJellyContractJourney()",
+      "testIdentifierURL" : "test://com.apple.xcode/PetalWorks/SyrupChecks/Yx/testJellyContractJourney",
+      "testName" : "testJellyContractJourney()"
+    }
+  ],
+  "title" : "Test - PetalWorks",
+  "topInsights" : [
+    {
+      "category" : "Common Failures",
+      "impact" : "66% of failures",
+      "text" : "2 runs of 2 tests failed with XCTAssertTrue failed - Could not reach \"belt-17\" Button"
+    },
+    {
+      "category" : "Longest Test Runs",
+      "impact" : "32% of duration",
+      "text" : "1 longest test run with outlier durations exceeding 133.49s (three standard deviations)"
+    }
+  ],
+  "totalTestCount" : 20
+}

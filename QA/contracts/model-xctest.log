@@ -1,0 +1,25 @@
+Test Suite 'Yx' started at 2026-12-02 00:17:35.376.
+Test Case '-[check.Yx testBackwardClockCannotRestartProductionOrSpend]' started.
+Test Case '-[check.Yx testBackwardClockCannotRestartProductionOrSpend]' passed (0.001 seconds).
+Test Case '-[check.Yx testBottlenecksAndJellyProgressRoundTrip]' started.
+Test Case '-[check.Yx testBottlenecksAndJellyProgressRoundTrip]' passed (0.005 seconds).
+Test Case '-[check.Yx testDailySeasonAndSaveRoundTrip]' started.
+Test Case '-[check.Yx testDailySeasonAndSaveRoundTrip]' passed (0.000 seconds).
+Test Case '-[check.Yx testEveryJellyContractHasDeterministicZeroDefectSolution]' started.
+Test Case '-[check.Yx testEveryJellyContractHasDeterministicZeroDefectSolution]' passed (0.118 seconds).
+Test Case '-[check.Yx testExpiredParcelRefundsReservedSweets]' started.
+Test Case '-[check.Yx testExpiredParcelRefundsReservedSweets]' passed (0.000 seconds).
+Test Case '-[check.Yx testFrequentAndOfflineTicksAgree]' started.
+Test Case '-[check.Yx testFrequentAndOfflineTicksAgree]' passed (0.004 seconds).
+Test Case '-[check.Yx testMergesUnlockAllRecipesAndRespectStock]' started.
+Test Case '-[check.Yx testMergesUnlockAllRecipesAndRespectStock]' passed (0.001 seconds).
+Test Case '-[check.Yx testPackingQueueDeadlinesAndNoDuplicateDelivery]' started.
+Test Case '-[check.Yx testPackingQueueDeadlinesAndNoDuplicateDelivery]' passed (0.000 seconds).
+Test Case '-[check.Yx testProductionIsExactAndIdempotent]' started.
+Test Case '-[check.Yx testProductionIsExactAndIdempotent]' passed (0.000 seconds).
+Test Case '-[check.Yx testUpgradesChargeOnceAndUseOldRateFirst]' started.
+Test Case '-[check.Yx testUpgradesChargeOnceAndUseOldRateFirst]' passed (0.000 seconds).
+Test Case '-[check.Yx testWeeklyBlueprintChangesAtMondayMidnightUTC]' started.
+Test Case '-[check.Yx testWeeklyBlueprintChangesAtMondayMidnightUTC]' passed (0.001 seconds).
+Test Suite 'Yx' passed at 2026-12-02 00:17:35.509.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.131 (0.132) seconds

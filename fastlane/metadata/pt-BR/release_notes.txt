@@ -1,0 +1,1 @@
+A versão 1.2.3 inclui a oficina de doces, pedidos de lojas, a Semana dos Doces e a campanha de contratos de gelatina. As configurações permitem exportar e importar registros da fábrica manualmente.

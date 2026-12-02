@@ -1,0 +1,1251 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project PetalWorks.xcodeproj -scheme PetalWorks -destination id=10BA2219-13B7-4AD8-B450-C665A357A641 -parallel-testing-enabled NO -jobs 2 -derivedDataPath /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/01_sweet_bonanza/02_sweet_factory/Build/BrandVerification -resultBundlePath /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/01_sweet_bonanza/02_sweet_factory/QA/diorama/iPhone.xcresult CODE_SIGNING_ALLOWED=NO test-without-building
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+Writing result bundle at path:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/01_sweet_bonanza/02_sweet_factory/QA/diorama/iPhone.xcresult
+
+2026-12-02 04:23:14.526297+0300 SyrupChecks-Runner[93961:49814714] [Default] Running tests...
+objc[93961]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1063f8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10642c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-12-02 04:23:19.881.
+Test Suite 'SyrupChecks.xctest' started at 2026-12-02 04:23:19.883.
+Test Suite 'Yx' started at 2026-12-02 04:23:19.883.
+Test Case '-[SyrupChecks.Yx testBackwardClockCannotRestartProductionOrSpend]' started.
+    t =     0.01s Start Test at 2026-12-02 04:23:19.896
+    t =     0.05s Set Up
+    t =     0.06s Tear Down
+Test Case '-[SyrupChecks.Yx testBackwardClockCannotRestartProductionOrSpend]' passed (0.072 seconds).
+Test Case '-[SyrupChecks.Yx testBottlenecksAndJellyProgressRoundTrip]' started.
+    t =     0.00s Start Test at 2026-12-02 04:23:19.969
+    t =     0.02s Set Up
+    t =     0.03s Tear Down
+Test Case '-[SyrupChecks.Yx testBottlenecksAndJellyProgressRoundTrip]' passed (0.060 seconds).
+Test Case '-[SyrupChecks.Yx testBrandInExport]' started.
+    t =     0.00s Start Test at 2026-12-02 04:23:20.029
+    t =     0.02s Set Up
+    t =     0.03s Open com.sweetfactory.app
+    t =     0.03s     Launch com.sweetfactory.app
+2026-12-02 04:23:20.152 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:23:20.152 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     0.99s         Setting up automation session
+    t =     3.99s         Wait for com.sweetfactory.app to idle
+    t =     5.69s Checking existence of `"onboarding-skip" Button`
+    t =     5.81s Tap "onboarding-skip" Button
+    t =     5.81s     Wait for com.sweetfactory.app to idle
+    t =     5.83s     Find the "onboarding-skip" Button
+    t =     5.88s     Check for interrupting elements affecting "onboarding-skip" Button
+    t =     5.97s     Synthesize event
+    t =     6.44s     Wait for com.sweetfactory.app to idle
+    t =     6.79s Waiting 12.0s for "Sweet Factory" StaticText to exist
+    t =     7.80s     Checking `Expect predicate `existsNoRetry == 1` for object "Sweet Factory" StaticText`
+    t =     7.80s         Checking existence of `"Sweet Factory" StaticText`
+    t =     7.92s Tap "Settings" Button
+    t =     7.92s     Wait for com.sweetfactory.app to idle
+    t =     7.92s     Find the "Settings" Button
+    t =     8.03s     Check for interrupting elements affecting "slider.horizontal.3" Button
+    t =     8.14s     Synthesize event
+    t =     8.48s     Wait for com.sweetfactory.app to idle
+    t =     8.55s Waiting 5.0s for "Export file" Button to exist
+    t =     9.59s     Checking `Expect predicate `existsNoRetry == 1` for object "Export file" Button`
+    t =     9.59s         Checking existence of `"Export file" Button`
+    t =     9.77s Tap "Export file" Button
+    t =     9.77s     Wait for com.sweetfactory.app to idle
+    t =     9.79s     Find the "Export file" Button
+    t =    10.00s     Check for interrupting elements affecting "Export file" Button
+    t =    10.11s     Synthesize event
+    t =    10.43s     Wait for com.sweetfactory.app to idle
+    t =    10.44s Waiting 5.0s for Any (First Match) to exist
+    t =    11.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    11.48s         Checking existence of `Any (First Match)`
+    t =    11.79s         Capturing element debug description
+    t =    12.52s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    12.52s         Checking existence of `Any (First Match)`
+    t =    12.80s         Capturing element debug description
+    t =    13.47s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    13.47s         Checking existence of `Any (First Match)`
+    t =    13.74s         Capturing element debug description
+    t =    14.53s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    14.53s         Checking existence of `Any (First Match)`
+    t =    14.98s         Capturing element debug description
+    t =    15.44s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    15.44s         Checking existence of `Any (First Match)`
+    t =    15.76s         Capturing element debug description
+    t =    15.76s     Checking existence of `Any (First Match)`
+    t =    16.08s Collecting debug information to assist test failure triage
+    t =    16.08s     Requesting snapshot of accessibility hierarchy for app with pid 94030
+    t =    16.26s Swipe up Target Application 'com.sweetfactory.app'
+    t =    16.27s     Wait for com.sweetfactory.app to idle
+    t =    16.27s     Find the Target Application 'com.sweetfactory.app'
+    t =    16.36s     Check for interrupting elements affecting "Sweet Factory" Application
+    t =    18.40s     Synthesize event
+    t =    19.14s     Wait for com.sweetfactory.app to idle
+    t =    19.14s Checking existence of `Any (First Match)`
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/01_sweet_bonanza/02_sweet_factory/Tests/SyrupChecks.swift:207: error: -[SyrupChecks.Yx testBrandInExport] : XCTAssertTrue failed
+    t =    19.66s Find the Target Application 'com.sweetfactory.app'
+    t =    19.81s Added attachment named 'export-canonical-name'
+    t =    19.81s Tear Down
+Test Case '-[SyrupChecks.Yx testBrandInExport]' failed (20.051 seconds).
+Test Case '-[SyrupChecks.Yx testDailySeasonAndSaveRoundTrip]' started.
+    t =     0.00s Start Test at 2026-12-02 04:23:40.080
+    t =     0.01s Set Up
+    t =     0.02s Tear Down
+Test Case '-[SyrupChecks.Yx testDailySeasonAndSaveRoundTrip]' passed (0.040 seconds).
+Test Case '-[SyrupChecks.Yx testEveryJellyContractHasDeterministicZeroDefectSolution]' started.
+    t =     0.00s Start Test at 2026-12-02 04:23:40.120
+    t =     0.01s Set Up
+    t =     0.15s Tear Down
+Test Case '-[SyrupChecks.Yx testEveryJellyContractHasDeterministicZeroDefectSolution]' passed (0.163 seconds).
+Test Case '-[SyrupChecks.Yx testExpiredParcelRefundsReservedSweets]' started.
+    t =     0.00s Start Test at 2026-12-02 04:23:40.283
+    t =     0.02s Set Up
+    t =     0.02s Tear Down
+Test Case '-[SyrupChecks.Yx testExpiredParcelRefundsReservedSweets]' passed (0.043 seconds).
+Test Case '-[SyrupChecks.Yx testFirstLaunchOnboarding]' started.
+    t =     0.00s Start Test at 2026-12-02 04:23:40.326
+    t =     0.02s Set Up
+    t =     0.02s Open com.sweetfactory.app
+    t =     0.02s     Launch com.sweetfactory.app
+    t =     0.02s         Terminate com.sweetfactory.app:94030
+2026-12-02 04:23:41.412 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:23:41.412 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.30s         Setting up automation session
+    t =     3.64s         Wait for com.sweetfactory.app to idle
+    t =     4.97s Waiting 20.0s for "onboarding-title" StaticText to exist
+    t =     6.01s     Checking `Expect predicate `existsNoRetry == 1` for object "onboarding-title" StaticText`
+    t =     6.01s         Checking existence of `"onboarding-title" StaticText`
+    t =     6.04s Find the "onboarding-title" StaticText
+    t =     6.05s Checking existence of `"Sweet Factory" StaticText`
+    t =     6.07s Find the Target Application 'com.sweetfactory.app'
+    t =     6.15s Added attachment named 'onboarding-1-mold'
+    t =     6.15s Find the Target Application 'com.sweetfactory.app'
+    t =     6.16s Find the Target Application 'com.sweetfactory.app'
+    t =     6.17s Press Target Application 'com.sweetfactory.app'[0.76, 0.42] for 0.1 seconds, then drag to Target Application 'com.sweetfactory.app'[0.24, 0.42] with velocity of 104.00 pixels per second, and then hold for 0.3 seconds 
+    t =     6.17s     Wait for com.sweetfactory.app to idle
+    t =     6.18s     Find the Target Application 'com.sweetfactory.app'
+    t =     6.19s     Check for interrupting elements affecting "Sweet Factory" Application
+    t =     6.20s     Synthesize event
+    t =     6.21s         Find the Target Application 'com.sweetfactory.app'
+    t =     6.22s         Find the Target Application 'com.sweetfactory.app'
+    t =     6.23s         Find the Target Application 'com.sweetfactory.app'
+    t =     6.24s         Find the Target Application 'com.sweetfactory.app'
+    t =     6.26s         Find the Target Application 'com.sweetfactory.app'
+    t =     8.97s     Wait for com.sweetfactory.app to idle
+    t =     8.97s Find the "onboarding-title" StaticText
+    t =     8.99s Find the Target Application 'com.sweetfactory.app'
+    t =     9.07s Added attachment named 'onboarding-2-rollers'
+    t =     9.07s Find the Target Application 'com.sweetfactory.app'
+    t =     9.08s Find the Target Application 'com.sweetfactory.app'
+    t =     9.09s Press Target Application 'com.sweetfactory.app'[0.24, 0.42] for 0.1 seconds, then drag to Target Application 'com.sweetfactory.app'[0.76, 0.42] with velocity of 104.00 pixels per second, and then hold for 0.3 seconds 
+    t =     9.09s     Wait for com.sweetfactory.app to idle
+    t =     9.09s     Find the Target Application 'com.sweetfactory.app'
+    t =     9.11s     Check for interrupting elements affecting "Sweet Factory" Application
+    t =     9.12s     Synthesize event
+    t =     9.12s         Find the Target Application 'com.sweetfactory.app'
+    t =     9.13s         Find the Target Application 'com.sweetfactory.app'
+    t =     9.15s         Find the Target Application 'com.sweetfactory.app'
+    t =     9.16s         Find the Target Application 'com.sweetfactory.app'
+    t =     9.18s         Find the Target Application 'com.sweetfactory.app'
+    t =    11.88s     Wait for com.sweetfactory.app to idle
+    t =    11.88s Find the "onboarding-title" StaticText
+    t =    11.90s Tap "onboarding-next" Button
+    t =    11.90s     Wait for com.sweetfactory.app to idle
+    t =    11.90s     Find the "onboarding-next" Button
+    t =    11.91s     Check for interrupting elements affecting "onboarding-next" Button
+    t =    11.93s     Synthesize event
+    t =    12.24s     Wait for com.sweetfactory.app to idle
+    t =    12.25s Find the "onboarding-title" StaticText
+    t =    12.26s Find the Target Application 'com.sweetfactory.app'
+    t =    12.27s Find the Target Application 'com.sweetfactory.app'
+    t =    12.28s Press Target Application 'com.sweetfactory.app'[0.76, 0.42] for 0.1 seconds, then drag to Target Application 'com.sweetfactory.app'[0.24, 0.42] with velocity of 104.00 pixels per second, and then hold for 0.3 seconds 
+    t =    12.28s     Wait for com.sweetfactory.app to idle
+    t =    12.28s     Find the Target Application 'com.sweetfactory.app'
+    t =    12.29s     Check for interrupting elements affecting "Sweet Factory" Application
+    t =    12.31s     Synthesize event
+    t =    12.31s         Find the Target Application 'com.sweetfactory.app'
+    t =    12.32s         Find the Target Application 'com.sweetfactory.app'
+    t =    12.34s         Find the Target Application 'com.sweetfactory.app'
+    t =    12.35s         Find the Target Application 'com.sweetfactory.app'
+    t =    12.36s         Find the Target Application 'com.sweetfactory.app'
+    t =    15.07s     Wait for com.sweetfactory.app to idle
+    t =    15.07s Find the "onboarding-title" StaticText
+    t =    15.09s Find the Target Application 'com.sweetfactory.app'
+    t =    15.17s Added attachment named 'onboarding-3-ticket'
+    t =    15.17s Tap "onboarding-back" Button
+    t =    15.17s     Wait for com.sweetfactory.app to idle
+    t =    15.17s     Find the "onboarding-back" Button
+    t =    15.18s     Check for interrupting elements affecting "onboarding-back" Button
+    t =    15.19s     Synthesize event
+    t =    15.48s     Wait for com.sweetfactory.app to idle
+    t =    15.49s Find the "onboarding-title" StaticText
+    t =    15.50s Tap "onboarding-next" Button
+    t =    15.50s     Wait for com.sweetfactory.app to idle
+    t =    15.50s     Find the "onboarding-next" Button
+    t =    15.52s     Check for interrupting elements affecting "onboarding-next" Button
+    t =    15.53s     Synthesize event
+    t =    15.83s     Wait for com.sweetfactory.app to idle
+    t =    15.83s Find the Target Application 'com.sweetfactory.app'
+    t =    15.84s Find the Target Application 'com.sweetfactory.app'
+    t =    15.86s Press Target Application 'com.sweetfactory.app'[0.76, 0.42] for 0.1 seconds, then drag to Target Application 'com.sweetfactory.app'[0.24, 0.42] with velocity of 104.00 pixels per second, and then hold for 0.3 seconds 
+    t =    15.86s     Wait for com.sweetfactory.app to idle
+    t =    15.86s     Find the Target Application 'com.sweetfactory.app'
+    t =    15.88s     Check for interrupting elements affecting "Sweet Factory" Application
+    t =    15.89s     Synthesize event
+    t =    15.89s         Find the Target Application 'com.sweetfactory.app'
+    t =    15.90s         Find the Target Application 'com.sweetfactory.app'
+    t =    15.92s         Find the Target Application 'com.sweetfactory.app'
+    t =    15.93s         Find the Target Application 'com.sweetfactory.app'
+    t =    15.95s         Find the Target Application 'com.sweetfactory.app'
+    t =    18.66s     Wait for com.sweetfactory.app to idle
+    t =    18.93s Waiting 8.0s for "belt-17" Button to exist
+    t =    19.95s     Checking `Expect predicate `existsNoRetry == 1` for object "belt-17" Button`
+    t =    19.95s         Checking existence of `"belt-17" Button`
+    t =    20.12s         Capturing element debug description
+    t =    20.94s     Checking `Expect predicate `existsNoRetry == 1` for object "belt-17" Button`
+    t =    20.94s         Checking existence of `"belt-17" Button`
+    t =    21.04s         Capturing element debug description
+    t =    21.97s     Checking `Expect predicate `existsNoRetry == 1` for object "belt-17" Button`
+    t =    21.97s         Checking existence of `"belt-17" Button`
+    t =    22.07s         Capturing element debug description
+    t =    23.00s     Checking `Expect predicate `existsNoRetry == 1` for object "belt-17" Button`
+    t =    23.00s         Checking existence of `"belt-17" Button`
+    t =    23.10s         Capturing element debug description
+    t =    23.93s     Checking `Expect predicate `existsNoRetry == 1` for object "belt-17" Button`
+    t =    23.93s         Checking existence of `"belt-17" Button`
+    t =    24.04s         Capturing element debug description
+    t =    24.96s     Checking `Expect predicate `existsNoRetry == 1` for object "belt-17" Button`
+    t =    24.97s         Checking existence of `"belt-17" Button`
+    t =    25.06s         Capturing element debug description
+    t =    25.98s     Checking `Expect predicate `existsNoRetry == 1` for object "belt-17" Button`
+    t =    25.98s         Checking existence of `"belt-17" Button`
+    t =    26.08s         Capturing element debug description
+    t =    26.93s     Checking `Expect predicate `existsNoRetry == 1` for object "belt-17" Button`
+    t =    26.93s         Checking existence of `"belt-17" Button`
+    t =    27.03s         Capturing element debug description
+    t =    27.03s     Checking existence of `"belt-17" Button`
+    t =    27.13s Collecting debug information to assist test failure triage
+    t =    27.13s     Requesting snapshot of accessibility hierarchy for app with pid 94173
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/01_sweet_bonanza/02_sweet_factory/Tests/SyrupChecks.swift:236: error: -[SyrupChecks.Yx testFirstLaunchOnboarding] : XCTAssertTrue failed
+    t =    27.25s Find the "belt-17" Button
+    t =    28.35s     Find the "belt-17" Button (retry 1)
+    t =    29.46s     Find the "belt-17" Button (retry 2)
+    t =    29.55s Swipe up ScrollView (First Match)
+    t =    29.56s     Wait for com.sweetfactory.app to idle
+    t =    29.56s     Find the ScrollView (First Match)
+    t =    29.58s     Check for interrupting elements affecting ScrollView
+    t =    29.65s     Synthesize event
+    t =    30.10s     Wait for com.sweetfactory.app to idle
+    t =    30.72s Find the "belt-17" Button
+    t =    31.84s     Find the "belt-17" Button (retry 1)
+    t =    32.96s     Find the "belt-17" Button (retry 2)
+    t =    33.08s Swipe up ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    33.08s     Wait for com.sweetfactory.app to idle
+    t =    33.08s     Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    33.11s     Check for interrupting elements affecting ScrollView
+    t =    33.19s     Synthesize event
+    t =    33.63s     Wait for com.sweetfactory.app to idle
+    t =    34.14s Find the "belt-17" Button
+    t =    35.23s     Find the "belt-17" Button (retry 1)
+    t =    36.33s     Find the "belt-17" Button (retry 2)
+    t =    36.44s Swipe up ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    36.44s     Wait for com.sweetfactory.app to idle
+    t =    36.44s     Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    36.46s     Check for interrupting elements affecting ScrollView
+    t =    36.54s     Synthesize event
+    t =    36.98s     Wait for com.sweetfactory.app to idle
+    t =    37.46s Find the "belt-17" Button
+    t =    38.57s     Find the "belt-17" Button (retry 1)
+    t =    39.68s     Find the "belt-17" Button (retry 2)
+    t =    39.78s Swipe up ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    39.78s     Wait for com.sweetfactory.app to idle
+    t =    39.78s     Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    39.80s     Check for interrupting elements affecting ScrollView
+    t =    39.87s     Synthesize event
+    t =    40.32s     Wait for com.sweetfactory.app to idle
+    t =    40.79s Find the "belt-17" Button
+    t =    41.90s     Find the "belt-17" Button (retry 1)
+    t =    43.00s     Find the "belt-17" Button (retry 2)
+    t =    43.11s Swipe down ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    43.11s     Wait for com.sweetfactory.app to idle
+    t =    43.12s     Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    43.13s     Check for interrupting elements affecting ScrollView
+    t =    43.21s     Synthesize event
+    t =    43.66s     Wait for com.sweetfactory.app to idle
+    t =    44.27s Find the "belt-17" Button
+    t =    45.38s     Find the "belt-17" Button (retry 1)
+    t =    46.48s     Find the "belt-17" Button (retry 2)
+    t =    46.59s Swipe down ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    46.59s     Wait for com.sweetfactory.app to idle
+    t =    46.61s     Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    46.62s     Check for interrupting elements affecting ScrollView
+    t =    46.70s     Synthesize event
+    t =    47.14s     Wait for com.sweetfactory.app to idle
+    t =    47.62s Find the "belt-17" Button
+    t =    48.73s     Find the "belt-17" Button (retry 1)
+    t =    49.84s     Find the "belt-17" Button (retry 2)
+    t =    49.94s Swipe down ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    49.94s     Wait for com.sweetfactory.app to idle
+    t =    49.94s     Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    49.96s     Check for interrupting elements affecting ScrollView
+    t =    50.03s     Synthesize event
+    t =    50.48s     Wait for com.sweetfactory.app to idle
+    t =    50.96s Find the "belt-17" Button
+    t =    52.07s     Find the "belt-17" Button (retry 1)
+    t =    53.19s     Find the "belt-17" Button (retry 2)
+    t =    53.29s Swipe down ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    53.29s     Wait for com.sweetfactory.app to idle
+    t =    53.29s     Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    53.31s     Check for interrupting elements affecting ScrollView
+    t =    53.38s     Synthesize event
+    t =    53.82s     Wait for com.sweetfactory.app to idle
+    t =    54.31s Find the "belt-17" Button
+    t =    55.42s     Find the "belt-17" Button (retry 1)
+    t =    56.54s     Find the "belt-17" Button (retry 2)
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/01_sweet_bonanza/02_sweet_factory/Tests/SyrupChecks.swift:369: error: -[SyrupChecks.Yx testFirstLaunchOnboarding] : XCTAssertTrue failed - Could not reach "belt-17" Button
+    t =    56.64s Tap "belt-17" Button
+    t =    56.64s     Wait for com.sweetfactory.app to idle
+    t =    56.64s     Find the "belt-17" Button
+    t =    57.74s         Find the "belt-17" Button (retry 1)
+    t =    58.86s         Find the "belt-17" Button (retry 2)
+    t =    58.99s Requesting snapshot of accessibility hierarchy for app with pid 94173
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/01_sweet_bonanza/02_sweet_factory/Tests/SyrupChecks.swift:370: error: -[SyrupChecks.Yx testFirstLaunchOnboarding] : Failed to tap "belt-17" Button: No matches found for Elements matching predicate '"belt-17" IN identifiers' from input {(
+    Button, label: 'Done',
+    Button, identifier: 'jelly-diorama', label: 'Berry, row 1, column 1', Disabled,
+    Button, identifier: 'jelly-diorama', label: 'Down, row 1, column 2',
+    Button, identifier: 'jelly-diorama', label: 'Wall, row 1, column 3', Disabled,
+    Button, identifier: 'jelly-diorama', label: 'Wall, row 1, column 4', Disabled,
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 1, column 5',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 1, column 6',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 1, column 7',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 2, column 1',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 2, column 2',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 2, column 3',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 2, column 4',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 2, column 5',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 2, column 6',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 2, column 7',
+    Button, identifier: 'jelly-diorama', label: 'Peach, row 3, column 1', Disabled,
+    Button, identifier: 'jelly-diorama', label: 'Right, row 3, column 2',
+    Button, identifier: 'jelly-diorama', label: 'Right, row 3, column 3',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 3, column 4',
+    Button, identifier: 'jelly-diorama', label: 'Right, row 3, column 5',
+    Button, identifier: 'jelly-diorama', label: 'Right, row 3, column 6',
+    Button, identifier: 'jelly-diorama', label: 'Packer, row 3, column 7', Disabled,
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 4, column 1',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 4, column 2',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 4, column 3',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 4, column 4',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 4, column 5',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 4, column 6',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 4, column 7',
+    Button, identifier: 'jelly-diorama', label: 'Citrus, row 5, column 1', Disabled,
+    Button, identifier: 'jelly-diorama', label: 'Up, row 5, column 2',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 5, column 3',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 5, column 4',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 5, column 5',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 5, column 6',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 5, column 7',
+    Button, identifier: 'tool-Right', label: 'Right', Selected,
+    Button, identifier: 'tool-Down', label: 'Down',
+    Button, identifier: 'tool-Left', label: 'Left',
+    Button, identifier: 'tool-Up', label: 'Up',
+    Button, identifier: 'tool-erase', label: 'Erase',
+    Button, identifier: 'packer-menu', label: 'Packer: Compact',
+    Button, identifier: 'contract-play', label: 'Play line',
+    Button, identifier: 'contract-step', label: 'Step +1 s',
+    Button, identifier: 'contract-run', label: 'Run to end',
+    Button, label: 'Reset',
+    Button, identifier: 'contract-ship', label: 'Ship contract', Disabled,
+    Button, identifier: 'ingredient-0', label: 'Ingredient 1: Fruit',
+    Button, identifier: 'ingredient-1', label: 'Ingredient 2: Syrup',
+    Button, identifier: 'ingredient-2', label: 'Ingredient 3: Pectin',
+    Button, label: 'Save A',
+    Button, label: 'Load A', Disabled,
+    Button, label: 'Save B',
+    Button, label: 'Load B', Disabled,
+    Button, label: 'Compare A and B', Disabled,
+    Button, identifier: 'building.2.fill', label: 'Workshop', Selected,
+    Button, identifier: 'point.3.connected.trianglepath.dotted', label: 'Upgrades',
+    Button, identifier: 'shippingbox.fill', label: 'Orders',
+    Button, identifier: 'book.closed.fill', label: 'Recipes',
+    Button,
+    Button,
+    Button,
+    Button,
+    Button, identifier: 'slider.horizontal.3', label: 'Settings',
+    Button, identifier: 'open-contracts', label: 'Jelly contracts',
+    Button, identifier: 'questionmark.circle', label: 'How to play',
+    Button, label: 'Merge sweets',
+    Button, label: 'Collect 500 coins', Disabled,
+    Button, label: 'Change recipe'
+)}
+Possibly caused by runtime issues:
+Automation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 14;
+    "XC_kAXXCAttributeElementBaseType" = NSObject;
+    "XC_kAXXCAttributeElementType" = "SwiftUI.AccessibilityNode";
+    "XC_kAXXCAttributeTraits" = 1108101562369;
+}
+See test report attachments for more detail.
+    t =    59.11s Tear Down
+Test Case '-[SyrupChecks.Yx testFirstLaunchOnboarding]' failed (59.393 seconds).
+Test Case '-[SyrupChecks.Yx testFrenchInterface]' started.
+    t =     0.00s Start Test at 2026-12-02 04:24:39.719
+    t =     0.02s Set Up
+    t =     0.02s Open com.sweetfactory.app
+    t =     0.02s     Launch com.sweetfactory.app
+    t =     0.02s         Terminate com.sweetfactory.app:94173
+2026-12-02 04:24:40.776 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:24:40.776 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.27s         Setting up automation session
+    t =     2.92s         Wait for com.sweetfactory.app to idle
+    t =     4.22s Waiting 10.0s for "onboarding-title" StaticText to exist
+    t =     5.24s     Checking `Expect predicate `existsNoRetry == 1` for object "onboarding-title" StaticText`
+    t =     5.24s         Checking existence of `"onboarding-title" StaticText`
+    t =     5.29s Find the "onboarding-title" StaticText
+    t =     5.30s Checking existence of `"Sweet Factory" StaticText`
+    t =     5.32s Tap "onboarding-skip" Button
+    t =     5.32s     Wait for com.sweetfactory.app to idle
+    t =     5.32s     Find the "onboarding-skip" Button
+    t =     5.33s     Check for interrupting elements affecting "onboarding-skip" Button
+    t =     5.34s     Synthesize event
+    t =     5.65s     Wait for com.sweetfactory.app to idle
+    t =     5.72s Waiting 12.0s for Any (First Match) to exist
+    t =     6.76s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =     6.76s         Checking existence of `Any (First Match)`
+    t =     6.78s Find the Target Application 'com.sweetfactory.app'
+    t =     6.90s Added attachment named '10-french-workshop'
+    t =     6.90s Tap Any (First Match)
+    t =     6.91s     Wait for com.sweetfactory.app to idle
+    t =     6.91s     Find the Any (First Match)
+    t =     6.93s     Check for interrupting elements affecting "book.closed.fill" Button
+    t =     6.98s     Synthesize event
+    t =     7.28s     Wait for com.sweetfactory.app to idle
+    t =     9.02s Find the Target Application 'com.sweetfactory.app'
+    t =     9.11s Added attachment named '11-french-recipes'
+    t =     9.11s Tear Down
+Test Case '-[SyrupChecks.Yx testFrenchInterface]' passed (9.325 seconds).
+Test Case '-[SyrupChecks.Yx testFrequentAndOfflineTicksAgree]' started.
+    t =     0.00s Start Test at 2026-12-02 04:24:49.045
+    t =     0.02s Set Up
+    t =     0.02s Tear Down
+Test Case '-[SyrupChecks.Yx testFrequentAndOfflineTicksAgree]' passed (0.042 seconds).
+Test Case '-[SyrupChecks.Yx testJellyContractJourney]' started.
+    t =     0.00s Start Test at 2026-12-02 04:24:49.087
+    t =     0.01s Set Up
+    t =     0.02s Open com.sweetfactory.app
+    t =     0.02s     Launch com.sweetfactory.app
+    t =     0.02s         Terminate com.sweetfactory.app:94320
+2026-12-02 04:24:50.147 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:24:50.147 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.27s         Setting up automation session
+    t =     2.99s         Wait for com.sweetfactory.app to idle
+    t =     4.51s Waiting 20.0s for "open-contracts" Any to exist
+    t =     5.52s     Checking `Expect predicate `existsNoRetry == 1` for object "open-contracts" Any`
+    t =     5.52s         Checking existence of `"open-contracts" Any`
+    t =     5.63s Tap "open-contracts" Any
+    t =     5.63s     Wait for com.sweetfactory.app to idle
+    t =     5.64s     Find the "open-contracts" Any
+    t =     5.70s     Check for interrupting elements affecting "open-contracts" Button
+    t =     5.76s     Synthesize event
+    t =     6.05s     Wait for com.sweetfactory.app to idle
+    t =     6.48s Waiting 5.0s for "Order desk" StaticText to exist
+    t =     7.50s     Checking `Expect predicate `existsNoRetry == 1` for object "Order desk" StaticText`
+    t =     7.50s         Checking existence of `"Order desk" StaticText`
+    t =     7.54s Find the Target Application 'com.sweetfactory.app'
+    t =     7.64s Added attachment named 'diorama-order-desk'
+    t =     7.64s Tap "contract-1-1" Any
+    t =     7.64s     Wait for com.sweetfactory.app to idle
+    t =     7.64s     Find the "contract-1-1" Any
+    t =     7.70s     Check for interrupting elements affecting "contract-1-1" Button
+    t =     7.75s     Synthesize event
+    t =     8.05s     Wait for com.sweetfactory.app to idle
+    t =     8.40s Find the "belt-17" Button
+    t =     9.48s     Find the "belt-17" Button (retry 1)
+    t =    10.56s     Find the "belt-17" Button (retry 2)
+    t =    10.64s Swipe up ScrollView (First Match)
+    t =    10.64s     Wait for com.sweetfactory.app to idle
+    t =    10.64s     Find the ScrollView (First Match)
+    t =    10.67s     Check for interrupting elements affecting ScrollView
+    t =    10.72s     Synthesize event
+    t =    11.16s     Wait for com.sweetfactory.app to idle
+    t =    12.00s Find the "belt-17" Button
+    t =    13.07s     Find the "belt-17" Button (retry 1)
+    t =    14.13s     Find the "belt-17" Button (retry 2)
+    t =    14.20s Swipe up ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    14.20s     Wait for com.sweetfactory.app to idle
+    t =    14.20s     Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    14.23s     Check for interrupting elements affecting ScrollView
+    t =    14.28s     Synthesize event
+    t =    14.73s     Wait for com.sweetfactory.app to idle
+    t =    15.40s Find the "belt-17" Button
+    t =    16.47s     Find the "belt-17" Button (retry 1)
+    t =    17.53s     Find the "belt-17" Button (retry 2)
+    t =    17.61s Swipe up ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    17.61s     Wait for com.sweetfactory.app to idle
+    t =    17.61s     Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    17.64s     Check for interrupting elements affecting ScrollView
+    t =    17.69s     Synthesize event
+    t =    18.13s     Wait for com.sweetfactory.app to idle
+    t =    18.80s Find the "belt-17" Button
+    t =    19.88s     Find the "belt-17" Button (retry 1)
+    t =    20.97s     Find the "belt-17" Button (retry 2)
+    t =    21.05s Swipe up ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    21.05s     Wait for com.sweetfactory.app to idle
+    t =    21.05s     Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    21.08s     Check for interrupting elements affecting ScrollView
+    t =    21.13s     Synthesize event
+    t =    21.58s     Wait for com.sweetfactory.app to idle
+    t =    22.25s Find the "belt-17" Button
+    t =    23.33s     Find the "belt-17" Button (retry 1)
+    t =    24.40s     Find the "belt-17" Button (retry 2)
+    t =    24.47s Swipe down ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    24.47s     Wait for com.sweetfactory.app to idle
+    t =    24.47s     Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    24.50s     Check for interrupting elements affecting ScrollView
+    t =    24.55s     Synthesize event
+    t =    25.00s     Wait for com.sweetfactory.app to idle
+    t =    25.67s Find the "belt-17" Button
+    t =    26.74s     Find the "belt-17" Button (retry 1)
+    t =    27.82s     Find the "belt-17" Button (retry 2)
+    t =    27.90s Swipe down ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    27.90s     Wait for com.sweetfactory.app to idle
+    t =    27.90s     Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    27.93s     Check for interrupting elements affecting ScrollView
+    t =    27.98s     Synthesize event
+    t =    28.42s     Wait for com.sweetfactory.app to idle
+    t =    28.90s Find the "belt-17" Button
+    t =    29.96s     Find the "belt-17" Button (retry 1)
+    t =    31.03s     Find the "belt-17" Button (retry 2)
+    t =    31.11s Swipe down ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    31.11s     Wait for com.sweetfactory.app to idle
+    t =    31.11s     Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    31.14s     Check for interrupting elements affecting ScrollView
+    t =    31.19s     Synthesize event
+    t =    31.65s     Wait for com.sweetfactory.app to idle
+    t =    32.13s Find the "belt-17" Button
+    t =    33.20s     Find the "belt-17" Button (retry 1)
+    t =    34.29s     Find the "belt-17" Button (retry 2)
+    t =    34.37s Swipe down ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    34.37s     Wait for com.sweetfactory.app to idle
+    t =    34.37s     Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    34.40s     Check for interrupting elements affecting ScrollView
+    t =    34.45s     Synthesize event
+    t =    34.90s     Wait for com.sweetfactory.app to idle
+    t =    35.38s Find the "belt-17" Button
+    t =    36.46s     Find the "belt-17" Button (retry 1)
+    t =    37.54s     Find the "belt-17" Button (retry 2)
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/01_sweet_bonanza/02_sweet_factory/Tests/SyrupChecks.swift:369: error: -[SyrupChecks.Yx testJellyContractJourney] : XCTAssertTrue failed - Could not reach "belt-17" Button
+    t =    37.62s Tap "belt-17" Button
+    t =    37.62s     Wait for com.sweetfactory.app to idle
+    t =    37.62s     Find the "belt-17" Button
+    t =    38.68s         Find the "belt-17" Button (retry 1)
+    t =    39.75s         Find the "belt-17" Button (retry 2)
+    t =    39.83s Requesting snapshot of accessibility hierarchy for app with pid 94335
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/01_sweet_bonanza/02_sweet_factory/Tests/SyrupChecks.swift:370: error: -[SyrupChecks.Yx testJellyContractJourney] : Failed to tap "belt-17" Button: No matches found for Elements matching predicate '"belt-17" IN identifiers' from input {(
+    Button, identifier: 'building.2.fill', label: 'Workshop', Selected,
+    Button, identifier: 'point.3.connected.trianglepath.dotted', label: 'Upgrades',
+    Button, identifier: 'shippingbox.fill', label: 'Orders',
+    Button, identifier: 'book.closed.fill', label: 'Recipes',
+    Button, identifier: 'BackButton', label: 'Back',
+    Button, identifier: 'jelly-diorama', label: 'Berry, row 1, column 1', Disabled,
+    Button, identifier: 'jelly-diorama', label: 'Down, row 1, column 2',
+    Button, identifier: 'jelly-diorama', label: 'Wall, row 1, column 3', Disabled,
+    Button, identifier: 'jelly-diorama', label: 'Wall, row 1, column 4', Disabled,
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 1, column 5',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 1, column 6',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 1, column 7',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 2, column 1',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 2, column 2',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 2, column 3',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 2, column 4',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 2, column 5',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 2, column 6',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 2, column 7',
+    Button, identifier: 'jelly-diorama', label: 'Peach, row 3, column 1', Disabled,
+    Button, identifier: 'jelly-diorama', label: 'Right, row 3, column 2',
+    Button, identifier: 'jelly-diorama', label: 'Right, row 3, column 3',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 3, column 4',
+    Button, identifier: 'jelly-diorama', label: 'Right, row 3, column 5',
+    Button, identifier: 'jelly-diorama', label: 'Right, row 3, column 6',
+    Button, identifier: 'jelly-diorama', label: 'Packer, row 3, column 7', Disabled,
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 4, column 1',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 4, column 2',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 4, column 3',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 4, column 4',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 4, column 5',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 4, column 6',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 4, column 7',
+    Button, identifier: 'jelly-diorama', label: 'Citrus, row 5, column 1', Disabled,
+    Button, identifier: 'jelly-diorama', label: 'Up, row 5, column 2',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 5, column 3',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 5, column 4',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 5, column 5',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 5, column 6',
+    Button, identifier: 'jelly-diorama', label: 'Empty, row 5, column 7',
+    Button, identifier: 'tool-Right', label: 'Right', Selected,
+    Button, identifier: 'tool-Down', label: 'Down',
+    Button, identifier: 'tool-Left', label: 'Left',
+    Button, identifier: 'tool-Up', label: 'Up',
+    Button, identifier: 'tool-erase', label: 'Erase',
+    Button, identifier: 'packer-menu', label: 'Packer: Compact',
+    Button, identifier: 'contract-play', label: 'Play line',
+    Button, identifier: 'contract-step', label: 'Step +1 s',
+    Button, identifier: 'contract-run', label: 'Run to end',
+    Button, label: 'Reset',
+    Button, identifier: 'contract-ship', label: 'Ship contract', Disabled,
+    Button, identifier: 'ingredient-0', label: 'Ingredient 1: Fruit',
+    Button, identifier: 'ingredient-1', label: 'Ingredient 2: Syrup',
+    Button, identifier: 'ingredient-2', label: 'Ingredient 3: Pectin',
+    Button, label: 'Save A',
+    Button, label: 'Load A', Disabled,
+    Button, label: 'Save B',
+    Button, label: 'Load B', Disabled,
+    Button, label: 'Compare A and B', Disabled,
+    Button,
+    Button,
+    Button,
+    Button
+)}
+Possibly caused by runtime issues:
+Automation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 14;
+    "XC_kAXXCAttributeElementBaseType" = NSObject;
+    "XC_kAXXCAttributeElementType" = "SwiftUI.AccessibilityNode";
+    "XC_kAXXCAttributeTraits" = 1108101562369;
+}
+See test report attachments for more detail.
+    t =    39.90s Tear Down
+Test Case '-[SyrupChecks.Yx testJellyContractJourney]' failed (40.164 seconds).
+Test Case '-[SyrupChecks.Yx testMergesUnlockAllRecipesAndRespectStock]' started.
+    t =     0.00s Start Test at 2026-12-02 04:25:29.252
+    t =     0.02s Set Up
+    t =     0.02s Tear Down
+Test Case '-[SyrupChecks.Yx testMergesUnlockAllRecipesAndRespectStock]' passed (0.045 seconds).
+Test Case '-[SyrupChecks.Yx testNativeJourney]' started.
+    t =     0.00s Start Test at 2026-12-02 04:25:29.298
+    t =     0.01s Set Up
+    t =     0.01s Open com.sweetfactory.app
+    t =     0.01s     Launch com.sweetfactory.app
+    t =     0.01s         Terminate com.sweetfactory.app:94335
+2026-12-02 04:25:30.353 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:25:30.353 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.26s         Setting up automation session
+    t =     2.92s         Wait for com.sweetfactory.app to idle
+    t =     4.42s Waiting 15.0s for "Sweet Factory" StaticText to exist
+    t =     5.45s     Checking `Expect predicate `existsNoRetry == 1` for object "Sweet Factory" StaticText`
+    t =     5.45s         Checking existence of `"Sweet Factory" StaticText`
+    t =     5.57s Find the Target Application 'com.sweetfactory.app'
+    t =     5.69s Added attachment named '01-workshop'
+    t =     5.69s Tap Any (First Match)
+    t =     5.69s     Wait for com.sweetfactory.app to idle
+    t =     5.69s     Find the Any (First Match)
+    t =     5.71s     Check for interrupting elements affecting "Upgrades" Button
+    t =     5.76s     Synthesize event
+    t =     6.05s     Wait for com.sweetfactory.app to idle
+    t =     7.78s Find the Target Application 'com.sweetfactory.app'
+    t =     7.88s Added attachment named '02-upgrade-tree'
+    t =     7.88s Tap Any (First Match)
+    t =     7.88s     Wait for com.sweetfactory.app to idle
+    t =     7.88s     Find the Any (First Match)
+    t =     7.90s     Check for interrupting elements affecting "book.closed.fill" Button
+    t =     7.93s     Synthesize event
+    t =     8.22s     Wait for com.sweetfactory.app to idle
+    t =     9.93s Find the Target Application 'com.sweetfactory.app'
+    t =    10.03s Added attachment named '03-recipe-chest'
+    t =    11.06s Checking `Expect predicate `enabled == 1` for object "merge-0" Button`
+    t =    11.06s     Find the "merge-0" Button
+    t =    11.11s Tap "merge-0" Button
+    t =    11.11s     Wait for com.sweetfactory.app to idle
+    t =    11.11s     Find the "merge-0" Button
+    t =    11.15s     Check for interrupting elements affecting "merge-0" Button
+    t =    11.18s     Synthesize event
+    t =    11.47s     Wait for com.sweetfactory.app to idle
+    t =    11.48s Waiting 3.0s for "Peach drop" StaticText to exist
+    t =    12.49s     Checking `Expect predicate `existsNoRetry == 1` for object "Peach drop" StaticText`
+    t =    12.49s         Checking existence of `"Peach drop" StaticText`
+    t =    12.54s Find the Target Application 'com.sweetfactory.app'
+    t =    12.63s Added attachment named '04-discovery'
+    t =    12.63s Tap Any (First Match)
+    t =    12.63s     Wait for com.sweetfactory.app to idle
+    t =    12.63s     Find the Any (First Match)
+    t =    12.65s     Check for interrupting elements affecting "shippingbox.fill" Button
+    t =    12.69s     Synthesize event
+    t =    12.98s     Wait for com.sweetfactory.app to idle
+    t =    14.76s Waiting 40.0s for "packOrder" Button to exist
+    t =    15.79s     Checking `Expect predicate `existsNoRetry == 1` for object "packOrder" Button`
+    t =    15.79s         Checking existence of `"packOrder" Button`
+    t =    15.84s Find the "packOrder" Button
+    t =    15.90s Find the "packOrder" Button
+    t =    15.95s Find the "packOrder" Button
+    t =    16.00s Find the "packOrder" Button
+    t =    16.06s Find the "packOrder" Button
+    t =    16.12s Find the "packOrder" Button
+    t =    16.18s Find the "packOrder" Button
+    t =    16.24s Find the "packOrder" Button
+    t =    16.30s Find the "packOrder" Button
+    t =    16.35s Tap "packOrder" Button
+    t =    16.35s     Wait for com.sweetfactory.app to idle
+    t =    16.35s     Find the "packOrder" Button
+    t =    16.40s     Check for interrupting elements affecting "packOrder" Button
+    t =    16.50s     Synthesize event
+    t =    16.79s     Wait for com.sweetfactory.app to idle
+    t =    16.79s Find the Target Application 'com.sweetfactory.app'
+    t =    16.93s Added attachment named '05-packing-queue'
+    t =    16.93s Waiting 35.0s for "deliverOrder" Button to exist
+    t =    17.96s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    17.96s         Checking existence of `"deliverOrder" Button`
+    t =    18.06s         Capturing element debug description
+    t =    18.99s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    18.99s         Checking existence of `"deliverOrder" Button`
+    t =    19.09s         Capturing element debug description
+    t =    20.01s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    20.01s         Checking existence of `"deliverOrder" Button`
+    t =    20.11s         Capturing element debug description
+    t =    20.94s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    20.94s         Checking existence of `"deliverOrder" Button`
+    t =    21.04s         Capturing element debug description
+    t =    21.96s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    21.96s         Checking existence of `"deliverOrder" Button`
+    t =    22.06s         Capturing element debug description
+    t =    22.98s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    22.98s         Checking existence of `"deliverOrder" Button`
+    t =    23.09s         Capturing element debug description
+    t =    24.01s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    24.01s         Checking existence of `"deliverOrder" Button`
+    t =    24.12s         Capturing element debug description
+    t =    24.94s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    24.94s         Checking existence of `"deliverOrder" Button`
+    t =    25.04s         Capturing element debug description
+    t =    25.96s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    25.96s         Checking existence of `"deliverOrder" Button`
+    t =    26.06s         Capturing element debug description
+    t =    26.99s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    26.99s         Checking existence of `"deliverOrder" Button`
+    t =    27.09s         Capturing element debug description
+    t =    28.01s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    28.01s         Checking existence of `"deliverOrder" Button`
+    t =    28.10s         Capturing element debug description
+    t =    29.03s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    29.03s         Checking existence of `"deliverOrder" Button`
+    t =    29.08s Find the "deliverOrder" Button
+    t =    29.13s Find the "deliverOrder" Button
+    t =    29.17s Find the "deliverOrder" Button
+    t =    29.22s Find the "deliverOrder" Button
+    t =    29.27s Find the "deliverOrder" Button
+    t =    29.32s Find the "deliverOrder" Button
+    t =    29.37s Find the "deliverOrder" Button
+    t =    29.41s Find the "deliverOrder" Button
+    t =    29.46s Find the "deliverOrder" Button
+    t =    29.51s Tap "deliverOrder" Button
+    t =    29.51s     Wait for com.sweetfactory.app to idle
+    t =    29.52s     Find the "deliverOrder" Button
+    t =    29.56s     Check for interrupting elements affecting "deliverOrder" Button
+    t =    29.63s     Synthesize event
+    t =    29.93s     Wait for com.sweetfactory.app to idle
+    t =    29.93s Find the Target Application 'com.sweetfactory.app'
+    t =    30.06s Added attachment named '06-order-delivered'
+    t =    30.06s Tap Any (First Match)
+    t =    30.06s     Wait for com.sweetfactory.app to idle
+    t =    30.07s     Find the Any (First Match)
+    t =    30.08s     Check for interrupting elements affecting "building.2.fill" Button
+    t =    30.17s     Synthesize event
+    t =    30.45s     Wait for com.sweetfactory.app to idle
+    t =    32.13s Tap "Settings" Button
+    t =    32.13s     Wait for com.sweetfactory.app to idle
+    t =    32.13s     Find the "Settings" Button
+    t =    32.19s     Check for interrupting elements affecting "slider.horizontal.3" Button
+    t =    32.23s     Synthesize event
+    t =    32.52s     Wait for com.sweetfactory.app to idle
+    t =    32.99s Find the StaticText (First Match)
+    t =    33.07s Find the "Sweet Factory · 1.2.3 (17)" StaticText
+    t =    33.14s Find the "Sweet Factory · 1.2.3 (17)" StaticText
+    t =    33.20s Find the Target Application 'com.sweetfactory.app'
+    t =    33.31s Added attachment named '07-settings'
+    t =    33.31s Checking existence of `"Local reminders" Switch`
+    t =    33.37s Tap "Local reminders" Switch
+    t =    33.37s     Wait for com.sweetfactory.app to idle
+    t =    33.37s     Find the "Local reminders" Switch
+    t =    33.43s     Check for interrupting elements affecting "Local reminders" Switch
+    t =    33.48s     Synthesize event
+    t =    33.77s     Wait for com.sweetfactory.app to idle
+    t =    33.77s Waiting 4.0s for Alert (First Match) to exist
+    t =    34.81s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    34.81s         Checking existence of `Alert (First Match)`
+    t =    34.88s         Capturing element debug description
+    t =    35.81s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    35.82s         Checking existence of `Alert (First Match)`
+    t =    35.84s         Capturing element debug description
+    t =    36.86s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    36.87s         Checking existence of `Alert (First Match)`
+    t =    36.89s         Capturing element debug description
+    t =    37.78s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    37.78s         Checking existence of `Alert (First Match)`
+    t =    37.81s         Capturing element debug description
+    t =    37.81s     Checking existence of `Alert (First Match)`
+    t =    37.83s Collecting debug information to assist test failure triage
+    t =    37.83s     Requesting snapshot of accessibility hierarchy for app with pid 93611
+    t =    37.87s Tap "Done" Button
+    t =    37.87s     Wait for com.sweetfactory.app to idle
+    t =    37.87s     Find the "Done" Button
+    t =    37.94s     Check for interrupting elements affecting "Done" Button
+    t =    38.02s     Synthesize event
+    t =    38.31s     Wait for com.sweetfactory.app to idle
+    t =    38.69s Terminate com.sweetfactory.app:94394
+    t =    39.73s Open com.sweetfactory.app
+    t =    39.73s     Launch com.sweetfactory.app
+2026-12-02 04:26:09.027 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:26:09.027 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    39.94s         Setting up automation session
+    t =    41.58s         Wait for com.sweetfactory.app to idle
+    t =    43.05s Tap Any (First Match)
+    t =    43.06s     Wait for com.sweetfactory.app to idle
+    t =    43.08s     Find the Any (First Match)
+    t =    43.13s     Check for interrupting elements affecting "Recipes" Button
+    t =    43.19s     Synthesize event
+    t =    43.48s     Wait for com.sweetfactory.app to idle
+    t =    45.19s Waiting 5.0s for "Peach drop" StaticText to exist
+    t =    46.22s     Checking `Expect predicate `existsNoRetry == 1` for object "Peach drop" StaticText`
+    t =    46.22s         Checking existence of `"Peach drop" StaticText`
+    t =    46.28s Find the Target Application 'com.sweetfactory.app'
+    t =    46.37s Added attachment named '08-restored-save'
+    t =    46.37s Tap Any (First Match)
+    t =    46.37s     Wait for com.sweetfactory.app to idle
+    t =    46.37s     Find the Any (First Match)
+    t =    46.39s     Check for interrupting elements affecting "building.2.fill" Button
+    t =    46.44s     Synthesize event
+    t =    46.73s     Wait for com.sweetfactory.app to idle
+    t =    48.41s Pressing Home button
+    t =    95.88s Open com.sweetfactory.app
+    t =    95.88s     Activate com.sweetfactory.app
+    t =    95.91s         Wait for com.sweetfactory.app to idle
+    t =    95.91s Swipe up Target Application 'com.sweetfactory.app'
+    t =    95.91s     Wait for com.sweetfactory.app to idle
+    t =    95.91s     Find the Target Application 'com.sweetfactory.app'
+    t =    96.97s     Check for interrupting elements affecting "Sweet Factory" Application
+    t =    97.01s     Synthesize event
+    t =    97.43s     Wait for com.sweetfactory.app to idle
+    t =    99.54s Waiting 8.0s for "While you were away" StaticText to exist
+    t =   100.57s     Checking `Expect predicate `existsNoRetry == 1` for object "While you were away" StaticText`
+    t =   100.57s         Checking existence of `"While you were away" StaticText`
+    t =   100.62s Find the Target Application 'com.sweetfactory.app'
+    t =   100.72s Added attachment named '08b-offline-income'
+    t =   100.72s Tear Down
+Test Case '-[SyrupChecks.Yx testNativeJourney]' passed (101.014 seconds).
+Test Case '-[SyrupChecks.Yx testPackAndDeliverExistingOrder]' started.
+    t =     0.00s Start Test at 2026-12-02 04:27:10.312
+    t =     0.02s Set Up
+    t =     0.02s Open com.sweetfactory.app
+    t =     0.02s     Launch com.sweetfactory.app
+    t =     0.02s         Terminate com.sweetfactory.app:94433
+2026-12-02 04:27:11.381 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:27:11.381 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     2.85s         Wait for com.sweetfactory.app to idle
+    t =     4.32s Waiting 4.0s for "Orders" Button to exist
+    t =     5.36s     Checking `Expect predicate `existsNoRetry == 1` for object "Orders" Button`
+    t =     5.36s         Checking existence of `"Orders" Button`
+    t =     5.39s Tap "Orders" Button
+    t =     5.39s     Wait for com.sweetfactory.app to idle
+    t =     5.39s     Find the "Orders" Button
+    t =     5.40s     Check for interrupting elements affecting "Orders" Button
+    t =     5.44s     Synthesize event
+    t =     5.75s     Wait for com.sweetfactory.app to idle
+    t =     7.50s Waiting 40.0s for "packOrder" Button to exist
+    t =     8.53s     Checking `Expect predicate `existsNoRetry == 1` for object "packOrder" Button`
+    t =     8.53s         Checking existence of `"packOrder" Button`
+    t =     8.59s Find the "packOrder" Button
+    t =     8.64s Find the "packOrder" Button
+    t =     8.69s Find the "packOrder" Button
+    t =     8.74s Find the "packOrder" Button
+    t =     8.79s Find the "packOrder" Button
+    t =     8.84s Find the "packOrder" Button
+    t =     8.89s Find the "packOrder" Button
+    t =     8.95s Find the "packOrder" Button
+    t =     9.00s Find the "packOrder" Button
+    t =     9.05s Tap "packOrder" Button
+    t =     9.05s     Wait for com.sweetfactory.app to idle
+    t =     9.05s     Find the "packOrder" Button
+    t =     9.09s     Check for interrupting elements affecting "packOrder" Button
+    t =     9.18s     Synthesize event
+    t =     9.47s     Wait for com.sweetfactory.app to idle
+    t =     9.47s Checking existence of `"Packing queue" Button`
+    t =     9.62s Find the "Packing queue" Button
+    t =     9.73s Find the "Packing queue" Button
+    t =     9.84s Find the "Packing queue" Button
+    t =     9.96s Find the "Packing queue" Button
+    t =    10.07s Find the "Packing queue" Button
+    t =    10.18s Find the "Packing queue" Button
+    t =    10.30s Find the "Packing queue" Button
+    t =    10.43s Find the "Packing queue" Button
+    t =    10.54s Find the "Packing queue" Button
+    t =    10.65s Tap "Packing queue" Button
+    t =    10.65s     Wait for com.sweetfactory.app to idle
+    t =    10.65s     Find the "Packing queue" Button
+    t =    10.76s     Check for interrupting elements affecting "Packing queue" Button
+    t =    10.85s     Synthesize event
+    t =    11.14s     Wait for com.sweetfactory.app to idle
+    t =    12.78s Find the Target Application 'com.sweetfactory.app'
+    t =    12.87s Added attachment named 'existing-order-packing'
+    t =    12.87s Waiting 30.0s for "deliverOrder" Button to exist
+    t =    13.91s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    13.91s         Checking existence of `"deliverOrder" Button`
+    t =    13.97s         Capturing element debug description
+    t =    14.91s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    14.91s         Checking existence of `"deliverOrder" Button`
+    t =    14.97s         Capturing element debug description
+    t =    15.90s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    15.90s         Checking existence of `"deliverOrder" Button`
+    t =    15.97s         Capturing element debug description
+    t =    16.91s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    16.91s         Checking existence of `"deliverOrder" Button`
+    t =    16.97s         Capturing element debug description
+    t =    17.90s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    17.90s         Checking existence of `"deliverOrder" Button`
+    t =    17.97s         Capturing element debug description
+    t =    18.90s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    18.90s         Checking existence of `"deliverOrder" Button`
+    t =    18.96s         Capturing element debug description
+    t =    19.89s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    19.89s         Checking existence of `"deliverOrder" Button`
+    t =    19.95s         Capturing element debug description
+    t =    20.88s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    20.88s         Checking existence of `"deliverOrder" Button`
+    t =    20.93s         Capturing element debug description
+    t =    21.87s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    21.87s         Checking existence of `"deliverOrder" Button`
+    t =    21.93s         Capturing element debug description
+    t =    22.96s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    22.96s         Checking existence of `"deliverOrder" Button`
+    t =    23.02s         Capturing element debug description
+    t =    23.96s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    23.96s         Checking existence of `"deliverOrder" Button`
+    t =    24.01s         Capturing element debug description
+    t =    24.95s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    24.95s         Checking existence of `"deliverOrder" Button`
+    t =    25.01s         Capturing element debug description
+    t =    25.93s     Checking `Expect predicate `existsNoRetry == 1` for object "deliverOrder" Button`
+    t =    25.93s         Checking existence of `"deliverOrder" Button`
+    t =    25.98s Find the "deliverOrder" Button
+    t =    26.03s Find the "deliverOrder" Button
+    t =    26.08s Find the "deliverOrder" Button
+    t =    26.12s Find the "deliverOrder" Button
+    t =    26.17s Find the "deliverOrder" Button
+    t =    26.21s Find the "deliverOrder" Button
+    t =    26.26s Find the "deliverOrder" Button
+    t =    26.30s Find the "deliverOrder" Button
+    t =    26.34s Find the "deliverOrder" Button
+    t =    26.38s Tap "deliverOrder" Button
+    t =    26.39s     Wait for com.sweetfactory.app to idle
+    t =    26.39s     Find the "deliverOrder" Button
+    t =    26.42s     Check for interrupting elements affecting "deliverOrder" Button
+    t =    26.45s     Synthesize event
+    t =    26.74s     Wait for com.sweetfactory.app to idle
+    t =    26.75s Waiting 5.0s for "The conveyor is quiet" StaticText to exist
+    t =    27.78s     Checking `Expect predicate `existsNoRetry == 1` for object "The conveyor is quiet" StaticText`
+    t =    27.79s         Checking existence of `"The conveyor is quiet" StaticText`
+    t =    27.82s Checking existence of `"deliverOrder" Button`
+    t =    27.86s Find the Target Application 'com.sweetfactory.app'
+    t =    27.94s Added attachment named 'existing-order-delivered'
+    t =    27.95s Tear Down
+Test Case '-[SyrupChecks.Yx testPackAndDeliverExistingOrder]' passed (28.173 seconds).
+Test Case '-[SyrupChecks.Yx testPackingQueueDeadlinesAndNoDuplicateDelivery]' started.
+    t =     0.00s Start Test at 2026-12-02 04:27:38.486
+    t =     0.02s Set Up
+    t =     0.02s Tear Down
+Test Case '-[SyrupChecks.Yx testPackingQueueDeadlinesAndNoDuplicateDelivery]' passed (0.052 seconds).
+Test Case '-[SyrupChecks.Yx testProductionIsExactAndIdempotent]' started.
+    t =     0.00s Start Test at 2026-12-02 04:27:38.538
+    t =     0.02s Set Up
+    t =     0.02s Tear Down
+Test Case '-[SyrupChecks.Yx testProductionIsExactAndIdempotent]' passed (0.045 seconds).
+Test Case '-[SyrupChecks.Yx testTier1LanguageUI]' started.
+    t =     0.00s Start Test at 2026-12-02 04:27:38.584
+    t =     0.01s Set Up
+    t =     0.01s Open com.sweetfactory.app
+    t =     0.02s     Launch com.sweetfactory.app
+    t =     0.02s         Terminate com.sweetfactory.app:94473
+2026-12-02 04:27:39.653 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:27:39.653 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     2.89s         Wait for com.sweetfactory.app to idle
+    t =     4.23s Waiting 12.0s for "onboarding-title" StaticText to exist
+    t =     5.26s     Checking `Expect predicate `existsNoRetry == 1` for object "onboarding-title" StaticText`
+    t =     5.26s         Checking existence of `"onboarding-title" StaticText`
+    t =     5.31s Find the "onboarding-title" StaticText
+    t =     5.32s Checking existence of `"Sweet Factory" StaticText`
+    t =     5.33s Tap "onboarding-skip" Button
+    t =     5.33s     Wait for com.sweetfactory.app to idle
+    t =     5.33s     Find the "onboarding-skip" Button
+    t =     5.35s     Check for interrupting elements affecting "onboarding-skip" Button
+    t =     5.36s     Synthesize event
+    t =     5.67s     Wait for com.sweetfactory.app to idle
+    t =     5.77s Waiting 8.0s for "open-contracts" Any to exist
+    t =     6.81s     Checking `Expect predicate `existsNoRetry == 1` for object "open-contracts" Any`
+    t =     6.81s         Checking existence of `"open-contracts" Any`
+    t =     6.90s Tap "open-contracts" Any
+    t =     6.90s     Wait for com.sweetfactory.app to idle
+    t =     6.90s     Find the "open-contracts" Any
+    t =     6.95s     Check for interrupting elements affecting "open-contracts" Button
+    t =     7.01s     Synthesize event
+    t =     7.29s     Wait for com.sweetfactory.app to idle
+    t =     7.72s Waiting 8.0s for "Auftragstisch" StaticText to exist
+    t =     8.75s     Checking `Expect predicate `existsNoRetry == 1` for object "Auftragstisch" StaticText`
+    t =     8.75s         Checking existence of `"Auftragstisch" StaticText`
+    t =     8.80s Find the Target Application 'com.sweetfactory.app'
+    t =     8.90s Added attachment named 'locale-german'
+    t =     8.90s Terminate com.sweetfactory.app:94508
+    t =     9.95s Open com.sweetfactory.app
+    t =     9.95s     Launch com.sweetfactory.app
+2026-12-02 04:27:48.536 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:27:48.536 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    10.16s         Setting up automation session
+    t =    11.75s         Wait for com.sweetfactory.app to idle
+    t =    13.15s Waiting 12.0s for "onboarding-title" StaticText to exist
+    t =    14.18s     Checking `Expect predicate `existsNoRetry == 1` for object "onboarding-title" StaticText`
+    t =    14.18s         Checking existence of `"onboarding-title" StaticText`
+    t =    14.23s Find the "onboarding-title" StaticText
+    t =    14.24s Checking existence of `"Sweet Factory" StaticText`
+    t =    14.25s Tap "onboarding-skip" Button
+    t =    14.25s     Wait for com.sweetfactory.app to idle
+    t =    14.25s     Find the "onboarding-skip" Button
+    t =    14.26s     Check for interrupting elements affecting "onboarding-skip" Button
+    t =    14.28s     Synthesize event
+    t =    14.58s     Wait for com.sweetfactory.app to idle
+    t =    14.76s Waiting 8.0s for "open-contracts" Any to exist
+    t =    15.79s     Checking `Expect predicate `existsNoRetry == 1` for object "open-contracts" Any`
+    t =    15.79s         Checking existence of `"open-contracts" Any`
+    t =    15.88s Tap "open-contracts" Any
+    t =    15.88s     Wait for com.sweetfactory.app to idle
+    t =    15.88s     Find the "open-contracts" Any
+    t =    15.93s     Check for interrupting elements affecting "open-contracts" Button
+    t =    15.99s     Synthesize event
+    t =    16.28s     Wait for com.sweetfactory.app to idle
+    t =    16.72s Waiting 8.0s for "注文受付" StaticText to exist
+    t =    17.75s     Checking `Expect predicate `existsNoRetry == 1` for object "注文受付" StaticText`
+    t =    17.75s         Checking existence of `"注文受付" StaticText`
+    t =    17.79s Find the Target Application 'com.sweetfactory.app'
+    t =    17.89s Added attachment named 'locale-japanese'
+    t =    17.89s Terminate com.sweetfactory.app:94511
+    t =    18.94s Open com.sweetfactory.app
+    t =    18.94s     Launch com.sweetfactory.app
+2026-12-02 04:27:57.528 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:27:57.528 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    19.15s         Setting up automation session
+    t =    20.81s         Wait for com.sweetfactory.app to idle
+    t =    22.11s Waiting 12.0s for "onboarding-title" StaticText to exist
+    t =    23.14s     Checking `Expect predicate `existsNoRetry == 1` for object "onboarding-title" StaticText`
+    t =    23.14s         Checking existence of `"onboarding-title" StaticText`
+    t =    23.18s Find the "onboarding-title" StaticText
+    t =    23.19s Checking existence of `"Sweet Factory" StaticText`
+    t =    23.20s Tap "onboarding-skip" Button
+    t =    23.20s     Wait for com.sweetfactory.app to idle
+    t =    23.20s     Find the "onboarding-skip" Button
+    t =    23.22s     Check for interrupting elements affecting "onboarding-skip" Button
+    t =    23.23s     Synthesize event
+    t =    23.54s     Wait for com.sweetfactory.app to idle
+    t =    23.60s Waiting 8.0s for "open-contracts" Any to exist
+    t =    24.63s     Checking `Expect predicate `existsNoRetry == 1` for object "open-contracts" Any`
+    t =    24.63s         Checking existence of `"open-contracts" Any`
+    t =    24.71s Tap "open-contracts" Any
+    t =    24.71s     Wait for com.sweetfactory.app to idle
+    t =    24.71s     Find the "open-contracts" Any
+    t =    24.76s     Check for interrupting elements affecting "open-contracts" Button
+    t =    24.82s     Synthesize event
+    t =    25.11s     Wait for com.sweetfactory.app to idle
+    t =    25.48s Waiting 8.0s for "Order desk" StaticText to exist
+    t =    26.52s     Checking `Expect predicate `existsNoRetry == 1` for object "Order desk" StaticText`
+    t =    26.52s         Checking existence of `"Order desk" StaticText`
+    t =    26.56s Find the Target Application 'com.sweetfactory.app'
+    t =    26.66s Added attachment named 'locale-fallback-en-US'
+    t =    26.66s Terminate com.sweetfactory.app:94527
+    t =    27.70s Tear Down
+Test Case '-[SyrupChecks.Yx testTier1LanguageUI]' passed (27.752 seconds).
+Test Case '-[SyrupChecks.Yx testTier1LocaleResolutionAndContentIDs]' started.
+    t =     0.00s Start Test at 2026-12-02 04:28:06.337
+    t =     0.02s Set Up
+    t =     0.02s Tear Down
+Test Case '-[SyrupChecks.Yx testTier1LocaleResolutionAndContentIDs]' passed (0.045 seconds).
+Test Case '-[SyrupChecks.Yx testUpgradesChargeOnceAndUseOldRateFirst]' started.
+    t =     0.00s Start Test at 2026-12-02 04:28:06.382
+    t =     0.01s Set Up
+    t =     0.01s Tear Down
+Test Case '-[SyrupChecks.Yx testUpgradesChargeOnceAndUseOldRateFirst]' passed (0.041 seconds).
+Test Case '-[SyrupChecks.Yx testWeeklyBlueprintChangesAtMondayMidnightUTC]' started.
+    t =     0.00s Start Test at 2026-12-02 04:28:06.423
+    t =     0.01s Set Up
+    t =     0.01s Tear Down
+Test Case '-[SyrupChecks.Yx testWeeklyBlueprintChangesAtMondayMidnightUTC]' passed (0.039 seconds).
+Test Case '-[SyrupChecks.Yx testWidgetGallery]' started.
+    t =     0.00s Start Test at 2026-12-02 04:28:06.462
+    t =     0.01s Set Up
+    t =     0.01s Open com.sweetfactory.app
+    t =     0.01s     Launch com.sweetfactory.app
+2026-12-02 04:28:06.476 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:28:06.476 xcodebuild[93878:49813782] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     0.22s         Setting up automation session
+    t =     1.70s         Wait for com.sweetfactory.app to idle
+    t =     3.17s Pressing Home button
+    t =     3.64s Waiting 8.0s for "Sweet Factory" Icon to exist
+    t =     4.67s     Checking `Expect predicate `existsNoRetry == 1` for object "Sweet Factory" Icon`
+    t =     4.67s         Checking existence of `"Sweet Factory" Icon`
+    t =     4.71s Find the "Sweet Factory" Icon
+    t =     4.73s Find the Application 'com.apple.springboard'
+    t =     4.87s Added attachment named 'brand-home-screen'
+    t =     4.87s Press "Sweet Factory" Icon for 1.2 seconds
+    t =     4.87s     Wait for com.apple.springboard to idle
+    t =     4.88s     Find the "Sweet Factory" Icon
+    t =     4.90s     Check for interrupting elements affecting "Sweet Factory" Icon
+    t =     4.92s     Synthesize event
+    t =     6.35s     Wait for com.apple.springboard to idle
+    t =    66.37s App animations complete notification not received, will attempt to continue.
+    t =    66.37s Waiting 3.0s for Any (First Match) to exist
+    t =    67.40s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    67.40s         Checking existence of `Any (First Match)`
+    t =    67.51s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =    67.51s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =    67.52s Find the Any (First Match)
+    t =    67.57s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =    67.57s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =    67.58s Tap "com.apple.springboardhome.application-shortcut-item.rearrange-icons" Button
+    t =    67.58s     Wait for com.apple.springboard to idle
+    t =   127.60s App animations complete notification not received, will attempt to continue.
+    t =   127.61s     Find the "com.apple.springboardhome.application-shortcut-item.rearrange-icons" Button
+    t =   127.66s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   127.67s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   127.68s     Check for interrupting elements affecting "com.apple.springboardhome.application-shortcut-item.rearrange-icons" Button
+    t =   127.72s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   127.72s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   127.73s     Synthesize event
+    t =   128.02s     Wait for com.apple.springboard to idle
+    t =   128.86s Waiting 3.0s for Any (First Match) to exist
+    t =   129.90s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   129.90s         Checking existence of `Any (First Match)`
+    t =   129.92s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   129.92s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   129.93s Find the Any (First Match)
+    t =   129.94s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   129.94s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   129.96s Tap "Edit" Button
+    t =   129.96s     Wait for com.apple.springboard to idle
+    t =   129.96s     Find the "Edit" Button
+    t =   129.97s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   129.97s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   129.98s     Check for interrupting elements affecting "Edit" Button
+    t =   130.00s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   130.00s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   130.01s     Synthesize event
+    t =   130.30s     Wait for com.apple.springboard to idle
+    t =   131.18s Waiting 3.0s for Any (First Match) to exist
+    t =   132.22s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   132.22s         Checking existence of `Any (First Match)`
+    t =   132.29s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   132.29s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   132.30s Find the Any (First Match)
+    t =   132.35s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   132.35s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   132.37s Tap "Add Widget" Button
+    t =   132.37s     Wait for com.apple.springboard to idle
+    t =   132.37s     Find the "Add Widget" Button
+    t =   132.42s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   132.42s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   132.43s     Check for interrupting elements affecting "Add Widget" Button
+    t =   132.46s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   132.46s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   132.47s     Synthesize event
+    t =   132.76s     Wait for com.apple.springboard to idle
+    t =   133.86s Waiting 5.0s for SearchField (First Match) to exist
+    t =   134.90s     Checking `Expect predicate `existsNoRetry == 1` for object SearchField (First Match)`
+    t =   134.90s         Checking existence of `SearchField (First Match)`
+    t =   134.94s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   134.94s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   134.94s Tap SearchField (First Match)
+    t =   134.94s     Wait for com.apple.springboard to idle
+    t =   134.94s     Find the SearchField (First Match)
+    t =   134.97s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   134.97s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   134.97s     Check for interrupting elements affecting "Search Widgets" SearchField
+    t =   135.01s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   135.01s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   135.01s     Synthesize event
+    t =   135.30s     Wait for com.apple.springboard to idle
+    t =   135.84s Type 'Sweet Factory' into "Search Widgets" SearchField
+    t =   135.84s     Wait for com.apple.springboard to idle
+    t =   135.85s     Find the "Search Widgets" SearchField
+    t =   135.89s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   135.89s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   135.90s     Check for interrupting elements affecting "Search Widgets" SearchField
+    t =   135.94s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   135.94s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   135.94s     Synthesize event
+    t =   136.36s     Wait for com.apple.springboard to idle
+    t =   136.36s Waiting 8.0s for "Sweet Factory" StaticText to exist
+    t =   137.39s     Checking `Expect predicate `existsNoRetry == 1` for object "Sweet Factory" StaticText`
+    t =   137.40s         Checking existence of `"Sweet Factory" StaticText`
+    t =   137.46s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   137.46s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   137.47s Tap "Sweet Factory" StaticText
+    t =   137.47s     Wait for com.apple.springboard to idle
+    t =   137.47s     Find the "Sweet Factory" StaticText
+    t =   137.51s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   137.52s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   137.52s     Check for interrupting elements affecting "Sweet Factory" StaticText
+    t =   137.55s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   137.56s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   137.56s     Synthesize event
+    t =   137.57s         Scroll element to visible
+    t =   137.57s                 Retrying failed scroll-to-visible with containing cell Cell
+    t =   137.57s         Find the "Sweet Factory" StaticText
+    t =   137.61s             Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   137.62s             Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   137.63s         Computed hit point {-1, -1} after scrolling to visible
+    t =   137.91s     Wait for com.apple.springboard to idle
+    t =   138.66s Find the Application 'com.apple.springboard'
+    t =   138.69s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   138.69s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   138.80s Added attachment named '12-widget-gallery'
+    t =   138.80s Swipe left Application 'com.apple.springboard'
+    t =   138.80s     Wait for com.apple.springboard to idle
+    t =   138.80s     Find the Application 'com.apple.springboard'
+    t =   138.83s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   138.83s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   138.83s     Check for interrupting elements affecting " " Application
+    t =   138.86s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   138.86s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   138.86s     Synthesize event
+    t =   139.28s     Wait for com.apple.springboard to idle
+    t =   139.76s Find the Application 'com.apple.springboard'
+    t =   139.80s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   139.80s Ignoring failure to get hierarchy for remote element in process 94541 (Error getting main window kAXErrorServerNotFound)
+    t =   139.89s Added attachment named '13-widget-gallery-medium'
+    t =   139.90s Tear Down
+Test Case '-[SyrupChecks.Yx testWidgetGallery]' passed (140.206 seconds).
+Test Suite 'Yx' failed at 2026-12-02 04:30:26.668.
+	 Executed 20 tests, with 6 failures (0 unexpected) in 426.763 (426.785) seconds
+Test Suite 'SyrupChecks.xctest' failed at 2026-12-02 04:30:26.669.
+	 Executed 20 tests, with 6 failures (0 unexpected) in 426.763 (426.786) seconds
+Test Suite 'All tests' failed at 2026-12-02 04:30:26.669.
+	 Executed 20 tests, with 6 failures (0 unexpected) in 426.763 (426.788) seconds
+2026-12-02 04:30:26.986 xcodebuild[93878:49828981]  IDETestOperationsObserverDebug: Failure collecting diagnostics from simulator: Process exited with error 72:
+ xcrun: error: unable to find utility "simctl", not a developer tool or in PATH
+
+2026-12-02 04:30:26.990 xcodebuild[93878:49813782] [MT] IDETestOperationsObserverDebug: 439.306 elapsed -- Testing started completed.
+2026-12-02 04:30:26.990 xcodebuild[93878:49813782] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-02 04:30:26.990 xcodebuild[93878:49813782] [MT] IDETestOperationsObserverDebug: 439.306 sec, +439.306 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/01_sweet_bonanza/02_sweet_factory/QA/diorama/iPhone.xcresult
+
+Failing tests:
+	Yx.testBrandInExport()
+	Yx.testFirstLaunchOnboarding()
+	Yx.testFirstLaunchOnboarding()
+	Yx.testFirstLaunchOnboarding()
+	Yx.testJellyContractJourney()
+	Yx.testJellyContractJourney()
+
+** TEST EXECUTE FAILED **
+
+Testing started

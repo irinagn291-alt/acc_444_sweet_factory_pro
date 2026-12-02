@@ -1,0 +1,7 @@
+Run a sweet workshop and solve conveyor puzzles on iPhone and iPad. Your production lines make sweets and earn factory coins as time passes. Merge two matching sweets to discover the next recipe, then spend your coins on faster production, extra conveyors or shorter packing times.
+
+Pack orders for local shops and deliver them before their deadlines. Daily offers refresh at midnight UTC. During the first seven days of each month in UTC, Sweet Week rewards you with 500 factory coins for making 120 sweets and delivering three shop orders.
+
+Take on 100 jelly contracts across ten workshops, plus a weekly order. Lay directional belts to route berry, peach and citrus batches through one shared packer. Choose between compact and rapid packers, put the ingredients in the required order and run the simulation to see where batches stall or get rejected. Save two layouts to compare output, idle time and rejects. Meet all three flavour targets to ship, and earn a star for a shipment with zero rejects.
+
+Factory coins are earned and spent in the game. Sweet Factory has no purchases, adverts or account sign-in.

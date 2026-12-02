@@ -1,0 +1,1 @@
+Merge candy, fill shop orders, and route three fruit feeds through one packer. Play 100 jelly contracts and a rotating weekly order.

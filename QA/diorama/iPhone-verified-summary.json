@@ -1,0 +1,49 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "548B7E4F-B53C-4734-B98D-3CA081FF140F",
+        "deviceName" : "GF isolated manual-qa e4bcb6e181c34316878af2d5e1a263c3 iPhone 18 Pro",
+        "modelName" : "iPhone 18 Pro",
+        "osBuildNumber" : "24B8117",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 0,
+      "passedTests" : 20,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "PetalWorks · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 0,
+  "finishTime" : 1796175880.316,
+  "passedTests" : 20,
+  "result" : "Passed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796175427.164,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+
+  ],
+  "title" : "Test - PetalWorks",
+  "topInsights" : [
+    {
+      "category" : "Longest Test Runs",
+      "impact" : "31% of duration",
+      "text" : "1 longest test run with outlier durations exceeding 137.03s (three standard deviations)"
+    }
+  ],
+  "totalTestCount" : 20
+}

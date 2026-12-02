@@ -1,0 +1,5 @@
+Query chain:
+ →Find: Target Application 'com.sweetfactory.app'
+  ↪︎Find: Descendants matching type Any
+    ↪︎Find: Elements matching predicate 'label IN {"Sweet Factory - Records", "Sweet Factory - Records.json"} OR value IN {"Sweet Factory - Records", "Sweet Factory - Records.json"}'
+      ↪︎Find: First Match

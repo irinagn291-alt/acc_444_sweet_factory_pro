@@ -1,0 +1,4 @@
+Query chain:
+ →Find: Target Application 'com.sweetfactory.app'
+  ↪︎Find: Descendants matching type Button
+    ↪︎Find: Elements matching predicate '"belt-17" IN identifiers'

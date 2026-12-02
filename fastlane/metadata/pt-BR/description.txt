@@ -1,0 +1,7 @@
+Cuide de uma oficina de doces e resolva quebra-cabeças de esteiras no iPhone e no iPad. Suas linhas produzem doces e rendem moedas da fábrica com o passar do tempo. Combine dois doces iguais para descobrir a próxima receita. Use as moedas para acelerar a produção, instalar mais esteiras ou reduzir o tempo de embalagem.
+
+Embale pedidos das lojas e entregue cada pacote antes do prazo. As ofertas diárias mudam à meia-noite, no horário UTC. Nos primeiros sete dias de cada mês, pelo mesmo horário, produza 120 doces e entregue três pedidos para resgatar 500 moedas na Semana dos Doces.
+
+Jogue 100 contratos de gelatina em dez oficinas e um pedido que muda a cada semana. Posicione esteiras direcionais para levar lotes de frutas vermelhas, pêssego e frutas cítricas a uma única embaladora. Escolha um modelo compacto ou rápido, organize os ingredientes na ordem da receita e rode a simulação para identificar travamentos e rejeições. Salve dois traçados para comparar produção, tempo ocioso e lotes rejeitados. Atinja as metas dos três sabores para despachar e ganhe uma estrela no primeiro envio sem defeitos.
+
+As moedas da fábrica são ganhas e usadas no jogo. Sweet Factory não tem compras, anúncios nem login.

@@ -1,0 +1,9 @@
+{
+  "spec_sha256": "fdf4a7d78c1e90dbb595f07a9c1d08280bbb96c70f7251ee598455fb9fecf460",
+  "readme_sha256": "f0134d4bc1eab47d1b8d3e37be06fc510be0744a7dc17b95e258885e08ef7e93",
+  "artifacts": {
+    "SweetFactory-source.zip": "4e53d0fe5db9d496cd42ff3d664b5e399a030b1b6c8321775bc36f7c145d1ccd",
+    "SweetFactory-Simulator.zip": "bffdfa868ad2ef927d734140f1e547fda8f7c10d011e34527a98ec54c2df48b7",
+    "SweetFactory-iOS-unsigned.zip": "2b4f7196be1852c135a997fca0011e7d55cb3ba923e0ef75ff3aa0353a6b22ef"
+  }
+}

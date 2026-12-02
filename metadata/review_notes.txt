@@ -1,0 +1,10 @@
+Sweet Factory requires iOS or iPadOS 17.5 or later. No account, purchases, adverts or external currency exchange are involved. Factory coins are earned and spent in the game.
+
+1. On first launch, advance through the three intro scenes and tap Open first order. This opens a playable contract editor with three gaps in a starter layout. Skip opens the Workshop directly.
+2. In the Workshop, open Jelly contracts and select contract 1. Fill the missing belt tiles, set the required ingredient order and run the simulation to completion. Solution arrows are available. When all three flavour targets are met, ship the result. Save layouts A and B to open Compare lines and inspect the two results.
+3. In the Workshop, let a line produce stock. In Orders, choose an offer you can fill, pack it, wait for the parcel to become ready and deliver it before its deadline.
+4. In Settings, use Export file to save a JSON record to Files. Use Import file to select it and review the current and imported factory before choosing whether to replace the current save. Progress is stored locally. File transfer is manual and CloudKit sync is inactive.
+
+Local reminders are off by default. Enabling them requests permission for alerts, sound and badges for parcel readiness and Sweet Week. Gameplay remains available if permission is denied. The project declares APNs and a remote notification background mode. The app does not register for or send remote notifications. It does not request camera, microphone, photo library, location, health or calendar access. The privacy manifest declares no tracking or collected data types and declares UserDefaults access.
+
+The WidgetKit extension reads an App Group copy of the local save. Home Screen and accessory widgets show factory or parcel information. Tapping a widget opens Orders via petalworks://orders.

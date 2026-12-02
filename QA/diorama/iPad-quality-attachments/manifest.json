@@ -1,0 +1,44 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9000B2B2-AC2E-49BC-B0EC-00CF4A897BF5",
+        "deviceName" : "GF isolated manual-qa 8c70768cb73b46f4a4e836006b59eb73 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "95A7911C-F217-486C-BCFC-33D914F43EFA.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "packer-label-final_0_32CA9481-AD7D-4869-8690-B989268CB8E1.png",
+        "timestamp" : 1796178244.057
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9000B2B2-AC2E-49BC-B0EC-00CF4A897BF5",
+        "deviceName" : "GF isolated manual-qa 8c70768cb73b46f4a4e836006b59eb73 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "FA82C0B9-4420-47E9-8AC6-F5D7571EE429.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "import-reviewed_0_3A295F25-4284-487D-ACEE-9CE6DCF54747.png",
+        "timestamp" : 1796178238.437
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9000B2B2-AC2E-49BC-B0EC-00CF4A897BF5",
+        "deviceName" : "GF isolated manual-qa 8c70768cb73b46f4a4e836006b59eb73 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "C1EC4894-D3EF-456B-A107-60E5B2DD66D5.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "export-dismissed_0_2AD928F5-216A-42B6-9EA3-62A7C56B9191.png",
+        "timestamp" : 1796178225.017
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9000B2B2-AC2E-49BC-B0EC-00CF4A897BF5",
+        "deviceName" : "GF isolated manual-qa 8c70768cb73b46f4a4e836006b59eb73 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "E9164252-5D38-425F-B9A8-184EDBF36BDC.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "export-picker_0_5C1947CF-7467-4EB5-9925-CDF9CDB1E317.png",
+        "timestamp" : 1796178219.112
+      }
+    ],
+    "testIdentifier" : "Yx/testBrandInExport()",
+    "testIdentifierURL" : "test://com.apple.xcode/PetalWorks/SyrupChecks/Yx/testBrandInExport"
+  }
+]

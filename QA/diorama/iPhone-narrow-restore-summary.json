@@ -1,0 +1,52 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "modelName" : "iPhone 17e",
+        "osBuildNumber" : "24B8117",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 1,
+      "passedTests" : 0,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "PetalWorks · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 1,
+  "finishTime" : 1796182924.538,
+  "passedTests" : 0,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796182867.267,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "Failed to get matching snapshot: No matches found for Elements matching predicate '\"file-transfer-status\" IN identifiers' from input {(\n    StaticText, label: 'Settings',\n    StaticText, label: 'Sound',\n    StaticText, label: 'Reminders',\n    StaticText, label: 'Get a gentle reminder when a parcel is ready and when Sweet Week begins.',\n    StaticText, label: 'Reminders are off',\n    StaticText, label: 'Choose your factory',\n    StaticText, label: 'Review the imported save before replacing the one on this device. Coins and stock stay separate.',\n    StaticText, label: 'This device: 139 coins · Delivered: 0',\n    StaticText, label: 'Imported save: 126 coins · Delivered: 0',\n    StaticText, label: 'Stored on this device',\n    StaticText, label: 'Sound effects',\n    StaticText, label: 'Workshop music',\n    StaticText, label: 'Local reminders',\n    StaticText, label: 'Sweet Factory',\n    StaticText, label: 'A little sweetness, always growing',\n    StaticText, label: 'Factory coins',\n    StaticText, label: 'Coins / minute',\n    StaticText, label: '139',\n    StaticText, label: '33',\n    StaticText, label: 'THE CANDY FLOOR',\n    StaticText, label: 'Running',\n    StaticText, label: 'Good things take a little time.',\n    StaticText, label: 'Your factory keeps working while you’re away.',\n    StaticText, label: 'Production lines',\n    StaticText, label: 'On the shelf',\n    StaticText, label: 'Sweet Week',\n    StaticText, label: 'Now open',\n    StaticText, label: 'A fresh collection challenge on days 1–7 of each month (UTC).',\n    StaticText, label: 'Make 120 sweets · 3/120',\n    StaticText, label: 'Deliver 3 orders · 0/3',\n    StaticText, label: 'Factory coins stay in this game and are used for upgrades and decorations.',\n    StaticText, label: 'Jelly contracts',\n    StaticText, label: '🍬',\n    StaticText, label: '🍬',\n    StaticText, label: '🍬',\n    StaticText, label: '🍬',\n    StaticText, label: 'Line 1',\n    StaticText, label: 'Berry jelly',\n    StaticText, label: 'Cooling',\n    StaticText, label: '2 sec',\n    StaticText, label: 'Change recipe'\n)}\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Other from legacy attributes vs StaticText from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 48;\n    \"XC_kAXXCAttributeElementBaseType\" = UILabel;\n    \"XC_kAXXCAttributeElementType\" = UILabel;\n    \"XC_kAXXCAttributeTraits\" = 8590000128;\n}\nSee test report attachments for more detail.",
+      "targetName" : "SyrupChecks",
+      "testIdentifier" : 1,
+      "testIdentifierString" : "Yx/testRestoreExportAndNarrowPacker()",
+      "testIdentifierURL" : "test://com.apple.xcode/PetalWorks/SyrupChecks/Yx/testRestoreExportAndNarrowPacker",
+      "testName" : "testRestoreExportAndNarrowPacker()"
+    }
+  ],
+  "title" : "Test - PetalWorks",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 1
+}

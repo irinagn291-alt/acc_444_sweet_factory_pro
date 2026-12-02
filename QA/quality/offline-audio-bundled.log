@@ -1,0 +1,10 @@
+AVAudioFile offline PCM decode. Levels are digital dBFS. No playback engine is used.
+belt.wav | 3087 frames | peak -13.53 dBFS | RMS -26.14 dBFS | clipped 0 | first/last sample 0/0 | first/last 1 ms peak -33.31 dBFS / -90.31 dBFS
+jam.wav | 7497 frames | peak -15.11 dBFS | RMS -28.55 dBFS | clipped 0 | first/last sample 0/0 | first/last 1 ms peak -35.00 dBFS / digital silence
+pack.wav | 5292 frames | peak -16.40 dBFS | RMS -28.31 dBFS | clipped 0 | first/last sample 0/0 | first/last 1 ms peak -42.21 dBFS / digital silence
+reject.wav | 6836 frames | peak -14.80 dBFS | RMS -26.60 dBFS | clipped 0 | first/last sample 0/0 | first/last 1 ms peak -36.16 dBFS / digital silence
+ship.wav | 17199 frames | peak -11.34 dBFS | RMS -24.36 dBFS | clipped 0 | first/last sample 0/0 | first/last 1 ms peak -40.97 dBFS / digital silence
+workshop.wav | 264600 frames | peak -24.29 dBFS | RMS -36.01 dBFS | clipped 0 | first/last sample 0/0 | first/last 1 ms peak -90.31 dBFS / -84.29 dBFS
+Cue RMS is 7.46 to 11.65 dB above music RMS.
+Loop seam step: 0 PCM units; both adjoining 1 ms windows below −75 dBFS peak.
+PASS: effect and music preference, music run/pause, and silent QA override (12 assertions).

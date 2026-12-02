@@ -1,0 +1,223 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "5336B0E3-34C7-4258-B9E6-FAD0DD959940.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "App UI hierarchy for com.sweetfactory_0_5C31D0B9-EED3-4045-85AA-7114F486ADB9.app",
+        "timestamp" : 1796182923.538
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "C0136FD9-98DB-47D0-8629-CD24552E9558",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-02 at 06.42.03 AM",
+        "timestamp" : 1796182923.538
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "3A78AFC7-349B-4B6D-8D13-4F92FAC9272C",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 06.41.59 AM",
+        "timestamp" : 1796182919.996
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "39F51C68-2186-499D-902A-8462B2B3C255",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 06.41.56 AM",
+        "timestamp" : 1796182916.304
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "5B9E8FD0-BF6F-4DAB-B8A6-74D12F9291BA",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 06.41.54 AM",
+        "timestamp" : 1796182914.765
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "80CAC7D2-DC8F-4C3B-ABB0-27EA5CDD1F93",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 06.41.52 AM",
+        "timestamp" : 1796182912.726
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "91AB027D-6057-45FA-83BF-CE16D274FFED.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "restore-mutated-peach_0_C81CC9AD-4872-4CB0-8FC9-D25F41057B82.png",
+        "timestamp" : 1796182912.357
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "D9366308-7915-4B09-9D32-84AFE55116EE",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 06.41.50 AM",
+        "timestamp" : 1796182910.946
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "7D0F9BA5-A994-45D2-A8D0-D309633C4715",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 06.41.47 AM",
+        "timestamp" : 1796182907.368
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "A13DE75B-74E3-41A5-93D6-0CD63B9D94E9",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 06.41.46 AM",
+        "timestamp" : 1796182906.607
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "64C371B7-CD6B-4927-9487-54DEE638B8C8.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"file-transfer-status\" StaticText`_0_907EA0FC-A329-4BBF-AD57-3CC50187CBE7.txt",
+        "timestamp" : 1796182905.019
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "C13DBAF8-5E04-4B98-AA1D-1C74102C04B3",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 06.41.43 AM",
+        "timestamp" : 1796182903.859
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "49279DCF-0F87-4CB0-9BEC-ACCEB2EC5FB1.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"Save\" Button`_0_0441BF89-AEC1-4175-8006-0D9E4CD5C576.txt",
+        "timestamp" : 1796182901.286
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "2B6EDE4E-95E2-4903-A84A-985D8736AFAD.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"Save\" Button`_0_E3E8DC79-ABB3-4BE6-B318-FFEB37BF1B75.txt",
+        "timestamp" : 1796182900.314
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "CCB6258F-DA26-4B84-B42F-CABA0B5EFD1F.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"Save\" Button`_0_A481A94D-9BC7-42ED-AFF2-062C11A21E0B.txt",
+        "timestamp" : 1796182899.339
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "8D6CEE5B-66A4-4553-A7D0-711485A9492C",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 06.41.38 AM",
+        "timestamp" : 1796182898.134
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "3C128BED-CF5B-44DB-AC49-554F2B6027DF",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 06.41.36 AM",
+        "timestamp" : 1796182896.84
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "F1A489BA-6266-45DA-8E34-967905BA565D",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 06.41.34 AM",
+        "timestamp" : 1796182894.806
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "DE9CC1F4-77FE-41B9-9E7A-A3FCBA7FAC5D",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 06.41.31 AM",
+        "timestamp" : 1796182891.597
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "FB37847B-E205-42D7-AC47-9383B2A50459",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-02 at 06.41.29 AM",
+        "timestamp" : 1796182889.705
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "926C500F-1393-4F82-8B6D-08A7DABF3DD6.mp4",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screen Recording 2026-12-02 at 06.41.21 AM.mp4",
+        "timestamp" : 1796182881.654
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "A30C051D-524B-4BD4-9FEF-8ADEB4D89C21.txt",
+        "isAssociatedWithFailure" : true,
+        "suggestedHumanReadableName" : "Complete Issue Description.txt"
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "40F9AA2F-D194-4038-A4D4-6F0873B1BFE2.txt",
+        "isAssociatedWithFailure" : true,
+        "suggestedHumanReadableName" : "App UI hierarchy for com.sweetfactory_0_FD86FD6B-5E01-4013-B76D-B37A0BB25F9A.app",
+        "timestamp" : 1796182923.71
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F3D3C677-414A-4360-B0F3-12261E83C038",
+        "deviceName" : "GF isolated manual-qa fd5a9474c776435ca7eab8f3f2f4a602 iPhone 17e",
+        "exportedFileName" : "0B6BA2FA-97D0-4A8B-AC6E-E53760AF2D28",
+        "isAssociatedWithFailure" : true,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-02 at 06.42.03 AM",
+        "timestamp" : 1796182923.71
+      }
+    ],
+    "testIdentifier" : "Yx/testRestoreExportAndNarrowPacker()",
+    "testIdentifierURL" : "test://com.apple.xcode/PetalWorks/SyrupChecks/Yx/testRestoreExportAndNarrowPacker"
+  }
+]

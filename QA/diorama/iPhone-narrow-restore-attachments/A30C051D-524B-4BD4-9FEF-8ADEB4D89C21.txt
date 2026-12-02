@@ -1,0 +1,51 @@
+Failed to get matching snapshot: No matches found for Elements matching predicate '"file-transfer-status" IN identifiers' from input {(
+    StaticText, label: 'Settings',
+    StaticText, label: 'Sound',
+    StaticText, label: 'Reminders',
+    StaticText, label: 'Get a gentle reminder when a parcel is ready and when Sweet Week begins.',
+    StaticText, label: 'Reminders are off',
+    StaticText, label: 'Choose your factory',
+    StaticText, label: 'Review the imported save before replacing the one on this device. Coins and stock stay separate.',
+    StaticText, label: 'This device: 139 coins · Delivered: 0',
+    StaticText, label: 'Imported save: 126 coins · Delivered: 0',
+    StaticText, label: 'Stored on this device',
+    StaticText, label: 'Sound effects',
+    StaticText, label: 'Workshop music',
+    StaticText, label: 'Local reminders',
+    StaticText, label: 'Sweet Factory',
+    StaticText, label: 'A little sweetness, always growing',
+    StaticText, label: 'Factory coins',
+    StaticText, label: 'Coins / minute',
+    StaticText, label: '139',
+    StaticText, label: '33',
+    StaticText, label: 'THE CANDY FLOOR',
+    StaticText, label: 'Running',
+    StaticText, label: 'Good things take a little time.',
+    StaticText, label: 'Your factory keeps working while you’re away.',
+    StaticText, label: 'Production lines',
+    StaticText, label: 'On the shelf',
+    StaticText, label: 'Sweet Week',
+    StaticText, label: 'Now open',
+    StaticText, label: 'A fresh collection challenge on days 1–7 of each month (UTC).',
+    StaticText, label: 'Make 120 sweets · 3/120',
+    StaticText, label: 'Deliver 3 orders · 0/3',
+    StaticText, label: 'Factory coins stay in this game and are used for upgrades and decorations.',
+    StaticText, label: 'Jelly contracts',
+    StaticText, label: '🍬',
+    StaticText, label: '🍬',
+    StaticText, label: '🍬',
+    StaticText, label: '🍬',
+    StaticText, label: 'Line 1',
+    StaticText, label: 'Berry jelly',
+    StaticText, label: 'Cooling',
+    StaticText, label: '2 sec',
+    StaticText, label: 'Change recipe'
+)}
+Possibly caused by runtime issues:
+Automation type mismatch: computed Other from legacy attributes vs StaticText from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 48;
+    "XC_kAXXCAttributeElementBaseType" = UILabel;
+    "XC_kAXXCAttributeElementType" = UILabel;
+    "XC_kAXXCAttributeTraits" = 8590000128;
+}
+See test report attachments for more detail.

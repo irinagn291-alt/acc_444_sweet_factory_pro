@@ -1,0 +1,29 @@
+{
+  "ageRating": "4+",
+  "price": "Free",
+  "privacy": "No tracking or developer data collection. Choose a file to open, or send a copy directly to someone. Changes stay on this device until you share again.",
+  "en": {
+    "name": "Sweet Factory",
+    "subtitle": "Bake, merge and grow",
+    "keywords": "idle factory,candy tycoon,baking game,sweets,merge,craft,conveyor,recipes,offline",
+    "description": "Build a tiny candy workshop at your own pace. Make sweets on independent conveyors, merge matching treats to discover eight recipes, and pack shop orders before their deadlines. Spend factory coins on faster tools, more production lines and colorful decorations. Your factory keeps producing while you are away. Daily shop orders and a collection challenge during the first seven days of every month bring new goals. Home Screen and Lock Screen widgets show saved factory progress. Fully free, offline gameplay with no ads or purchases. Choose a file to open, or send a copy directly to someone. Changes stay on this device until you share again."
+  },
+  "fr": {
+    "name": "Sweet Factory",
+    "subtitle": "Préparez, fusionnez, créez",
+    "keywords": "atelier,douceurs,fusion,recettes,confiserie,cuisine,hors ligne,production,commandes",
+    "description": "Créez un petit atelier de confiserie à votre rythme. Préparez des douceurs, fusionnez les recettes et livrez les commandes à temps. Améliorez les outils, ajoutez des chaînes et décorez votre atelier avec les pièces du jeu. La production continue en votre absence. Retrouvez des commandes quotidiennes et un défi de collection les sept premiers jours du mois. Les widgets affichent votre progression enregistrée. Jeu gratuit hors ligne, sans publicité ni achats. Ouvrez un fichier ou envoyez une copie directement à un proche. Les modifications restent sur cet appareil jusqu’au prochain partage."
+  },
+  "es": {
+    "name": "Sweet Factory",
+    "subtitle": "Hornea, fusiona y crece",
+    "keywords": "fábrica,dulces,fusión,recetas,repostería,cocina,sin conexión,pedidos,producción",
+    "description": "Crea una pequeña fábrica de dulces a tu ritmo. Prepara dulces, fusiona recetas y entrega pedidos a tiempo. Mejora herramientas, añade líneas y decora tu taller con las monedas del juego. La producción continúa mientras estás fuera. Descubre pedidos diarios y un reto de colección los primeros siete días del mes. Los widgets muestran el progreso guardado. Juego gratuito sin conexión, anuncios ni compras. Abre un archivo o envía una copia directamente. Los cambios quedan en este dispositivo hasta que vuelvas a compartirlos."
+  },
+  "it": {
+    "name": "Sweet Factory",
+    "subtitle": "Prepara, unisci e cresci",
+    "keywords": "fabbrica,dolci,unione,ricette,pasticceria,cucina,offline,ordini,produzione",
+    "description": "Crea una piccola fabbrica di dolci al tuo ritmo. Prepara dolci, unisci ricette e consegna gli ordini in tempo. Migliora gli strumenti, aggiungi linee e decora il laboratorio con le monete del gioco. La produzione continua mentre sei via. Scopri ordini giornalieri e una sfida di collezione nei primi sette giorni del mese. I widget mostrano i progressi salvati. Gioco gratuito offline, senza pubblicità né acquisti. Apri un file o invia una copia direttamente. Le modifiche restano sul dispositivo fino alla condivisione successiva."
+  }
+}

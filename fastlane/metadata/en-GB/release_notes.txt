@@ -1,0 +1,1 @@
+Version 1.2.3 includes the idle workshop, shop orders, Sweet Week and the jelly contract campaign. Settings supports manual export and import of factory records.

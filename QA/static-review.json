@@ -1,0 +1,18 @@
+{
+  "swift_source_files": 4,
+  "swift_test_files": 1,
+  "localized_entries": 161,
+  "locales": [
+    "en",
+    "fr",
+    "es",
+    "it"
+  ],
+  "pbx_object_ids": 61,
+  "projects_compared": 83,
+  "uuid_collisions": [],
+  "source_machine_paths": false,
+  "release_product_machine_paths": [],
+  "model_tests_passed": 8,
+  "dependencies": []
+}

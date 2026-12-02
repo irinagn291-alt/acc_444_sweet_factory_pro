@@ -1,0 +1,1 @@
+idle,candy,conveyor,puzzle,merge,jelly,workshop,orders,simulation,logistics

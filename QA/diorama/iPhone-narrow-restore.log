@@ -1,0 +1,262 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project PetalWorks.xcodeproj -scheme PetalWorks -destination id=F3D3C677-414A-4360-B0F3-12261E83C038 -parallel-testing-enabled NO -jobs 2 -derivedDataPath /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/01_sweet_bonanza/02_sweet_factory/Build/BrandVerification -resultBundlePath /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/01_sweet_bonanza/02_sweet_factory/QA/diorama/iPhone-narrow-restore.xcresult CODE_SIGNING_ALLOWED=NO "-only-testing:SyrupChecks/Yx/testRestoreExportAndNarrowPacker" test-without-building
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+Writing result bundle at path:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/01_sweet_bonanza/02_sweet_factory/QA/diorama/iPhone-narrow-restore.xcresult
+
+2026-12-02 06:41:16.759530+0300 SyrupChecks-Runner[54481:50470841] [Default] Running tests...
+objc[54481]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x105bac310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x105be0398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-02 06:41:21.490.
+Test Suite 'SyrupChecks.xctest' started at 2026-12-02 06:41:21.491.
+Test Suite 'Yx' started at 2026-12-02 06:41:21.491.
+Test Case '-[SyrupChecks.Yx testRestoreExportAndNarrowPacker]' started.
+    t =     0.00s Start Test at 2026-12-02 06:41:21.494
+    t =     0.16s Set Up
+    t =     0.18s Open com.sweetfactory.app
+    t =     0.18s     Launch com.sweetfactory.app
+2026-12-02 06:41:21.788 xcodebuild[54342:50469299] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 06:41:21.788 xcodebuild[54342:50469299] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     2.28s         Setting up automation session
+    t =     4.87s         Wait for com.sweetfactory.app to idle
+    t =     6.63s Waiting 5.0s for "onboarding-skip" Button to exist
+    t =     7.64s     Checking `Expect predicate `existsNoRetry == 1` for object "onboarding-skip" Button`
+    t =     7.64s         Checking existence of `"onboarding-skip" Button`
+    t =     7.69s Tap "onboarding-skip" Button
+    t =     7.69s     Wait for com.sweetfactory.app to idle
+    t =     7.70s     Find the "onboarding-skip" Button
+    t =     7.72s     Check for interrupting elements affecting "onboarding-skip" Button
+    t =     7.75s     Synthesize event
+    t =     8.21s     Wait for com.sweetfactory.app to idle
+    t =     8.61s Waiting 12.0s for "Sweet Factory" StaticText to exist
+    t =     9.65s     Checking `Expect predicate `existsNoRetry == 1` for object "Sweet Factory" StaticText`
+    t =     9.65s         Checking existence of `"Sweet Factory" StaticText`
+    t =     9.72s Tap Any (First Match)
+    t =     9.72s     Wait for com.sweetfactory.app to idle
+    t =     9.72s     Find the Any (First Match)
+    t =     9.75s     Check for interrupting elements affecting "book.closed.fill" Button
+    t =     9.82s     Synthesize event
+    t =    10.11s     Wait for com.sweetfactory.app to idle
+    t =    11.84s Waiting 5.0s for "merge-0" Button to exist
+    t =    12.87s     Checking `Expect predicate `existsNoRetry == 1` for object "merge-0" Button`
+    t =    12.87s         Checking existence of `"merge-0" Button`
+    t =    12.91s Checking existence of `"Peach drop" StaticText`
+    t =    12.95s Tap Any (First Match)
+    t =    12.95s     Wait for com.sweetfactory.app to idle
+    t =    12.96s     Find the Any (First Match)
+    t =    12.97s     Check for interrupting elements affecting "building.2.fill" Button
+    t =    13.02s     Synthesize event
+    t =    13.32s     Wait for com.sweetfactory.app to idle
+    t =    14.97s Tap "Settings" Button
+    t =    14.97s     Wait for com.sweetfactory.app to idle
+    t =    14.97s     Find the "Settings" Button
+    t =    15.02s     Check for interrupting elements affecting "slider.horizontal.3" Button
+    t =    15.06s     Synthesize event
+    t =    15.35s     Wait for com.sweetfactory.app to idle
+    t =    15.38s Find the "Export file" Button
+    t =    15.51s Find the "Export file" Button
+    t =    15.60s Find the "Export file" Button
+    t =    15.69s Find the "Export file" Button
+    t =    15.77s Find the "Export file" Button
+    t =    15.85s Find the "Export file" Button
+    t =    15.94s Find the "Export file" Button
+    t =    16.03s Find the "Export file" Button
+    t =    16.11s Find the "Export file" Button
+    t =    16.20s Tap "Export file" Button
+    t =    16.20s     Wait for com.sweetfactory.app to idle
+    t =    16.20s     Find the "Export file" Button
+    t =    16.28s     Check for interrupting elements affecting "Export file" Button
+    t =    16.35s     Synthesize event
+    t =    16.64s     Wait for com.sweetfactory.app to idle
+    t =    16.65s Waiting 10.0s for "Save" Button to exist
+    t =    17.68s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+    t =    17.68s         Checking existence of `"Save" Button`
+    t =    17.85s         Capturing element debug description
+    t =    18.68s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+    t =    18.68s         Checking existence of `"Save" Button`
+    t =    18.82s         Capturing element debug description
+    t =    19.65s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+    t =    19.65s         Checking existence of `"Save" Button`
+    t =    19.79s         Capturing element debug description
+    t =    20.73s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+    t =    20.73s         Checking existence of `"Save" Button`
+    t =    21.78s Tap "Save" Button
+    t =    21.78s     Wait for com.sweetfactory.app to idle
+    t =    21.78s     Find the "Save" Button
+    t =    21.97s     Check for interrupting elements affecting "DOCPicker.actionButton" Button
+    t =    22.06s     Synthesize event
+    t =    22.37s     Wait for com.sweetfactory.app to idle
+    t =    22.37s Waiting 20.0s for "file-transfer-status" StaticText to exist
+    t =    23.43s     Checking `Expect predicate `existsNoRetry == 1` for object "file-transfer-status" StaticText`
+    t =    23.43s         Checking existence of `"file-transfer-status" StaticText`
+    t =    23.53s         Capturing element debug description
+    t =    24.46s     Checking `Expect predicate `existsNoRetry == 1` for object "file-transfer-status" StaticText`
+    t =    24.46s         Checking existence of `"file-transfer-status" StaticText`
+    t =    24.56s Find the "file-transfer-status" StaticText
+    t =    24.66s Tap "Done" Button
+    t =    24.66s     Wait for com.sweetfactory.app to idle
+    t =    24.67s     Find the "Done" Button
+    t =    24.75s     Check for interrupting elements affecting "Done" Button
+    t =    24.82s     Synthesize event
+    t =    25.12s     Wait for com.sweetfactory.app to idle
+    t =    25.50s Tap Any (First Match)
+    t =    25.50s     Wait for com.sweetfactory.app to idle
+    t =    25.51s     Find the Any (First Match)
+    t =    25.53s     Check for interrupting elements affecting "book.closed.fill" Button
+    t =    25.59s     Synthesize event
+    t =    25.88s     Wait for com.sweetfactory.app to idle
+    t =    28.57s Checking `Expect predicate `enabled == 1` for object "merge-0" Button`
+    t =    28.57s     Find the "merge-0" Button
+    t =    28.61s Find the "merge-0" Button
+    t =    28.66s Find the "merge-0" Button
+    t =    28.72s Find the "merge-0" Button
+    t =    28.77s Find the "merge-0" Button
+    t =    28.82s Find the "merge-0" Button
+    t =    28.87s Find the "merge-0" Button
+    t =    28.92s Find the "merge-0" Button
+    t =    28.97s Find the "merge-0" Button
+    t =    29.02s Find the "merge-0" Button
+    t =    29.08s Tap "merge-0" Button
+    t =    29.08s     Wait for com.sweetfactory.app to idle
+    t =    29.08s     Find the "merge-0" Button
+    t =    29.13s     Check for interrupting elements affecting "merge-0" Button
+    t =    29.17s     Synthesize event
+    t =    29.46s     Wait for com.sweetfactory.app to idle
+    t =    29.46s Waiting 5.0s for "Peach drop" StaticText to exist
+    t =    30.49s     Checking `Expect predicate `existsNoRetry == 1` for object "Peach drop" StaticText`
+    t =    30.49s         Checking existence of `"Peach drop" StaticText`
+    t =    30.54s Find the "Peach drop" StaticText
+    t =    30.59s Find the "Peach drop" StaticText
+    t =    30.64s Find the "Peach drop" StaticText
+    t =    30.70s Find the "Peach drop" StaticText
+    t =    30.76s Find the Target Application 'com.sweetfactory.app'
+    t =    30.87s Added attachment named 'restore-mutated-peach'
+    t =    30.87s Tap Any (First Match)
+    t =    30.87s     Wait for com.sweetfactory.app to idle
+    t =    30.87s     Find the Any (First Match)
+    t =    30.89s     Check for interrupting elements affecting "building.2.fill" Button
+    t =    30.95s     Synthesize event
+    t =    31.24s     Wait for com.sweetfactory.app to idle
+    t =    32.89s Tap "Settings" Button
+    t =    32.89s     Wait for com.sweetfactory.app to idle
+    t =    32.89s     Find the "Settings" Button
+    t =    32.94s     Check for interrupting elements affecting "slider.horizontal.3" Button
+    t =    32.98s     Synthesize event
+    t =    33.27s     Wait for com.sweetfactory.app to idle
+    t =    33.69s Find the "Import file" Button
+    t =    33.78s Find the "Import file" Button
+    t =    33.85s Find the "Import file" Button
+    t =    33.92s Find the "Import file" Button
+    t =    34.00s Find the "Import file" Button
+    t =    34.07s Find the "Import file" Button
+    t =    34.15s Find the "Import file" Button
+    t =    34.22s Find the "Import file" Button
+    t =    34.30s Find the "Import file" Button
+    t =    34.39s Tap "Import file" Button
+    t =    34.39s     Wait for com.sweetfactory.app to idle
+    t =    34.39s     Find the "Import file" Button
+    t =    34.46s     Check for interrupting elements affecting "Import file" Button
+    t =    34.52s     Synthesize event
+    t =    34.81s     Wait for com.sweetfactory.app to idle
+    t =    34.82s Waiting 4.0s for Any (First Match) to exist
+    t =    35.85s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    35.85s         Checking existence of `Any (First Match)`
+    t =    36.73s Waiting 10.0s for Any (First Match) to exist
+    t =    37.77s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    37.77s         Checking existence of `Any (First Match)`
+    t =    37.94s Tap Any (First Match)
+    t =    37.94s     Wait for com.sweetfactory.app to idle
+    t =    37.94s     Find the Any (First Match)
+    t =    38.11s     Check for interrupting elements affecting "Sweet Factory - Records.json, json" Cell
+    t =    38.22s     Synthesize event
+    t =    38.51s     Wait for com.sweetfactory.app to idle
+    t =    38.65s Waiting 12.0s for "Use imported save" Button to exist
+    t =    39.69s     Checking `Expect predicate `existsNoRetry == 1` for object "Use imported save" Button`
+    t =    39.69s         Checking existence of `"Use imported save" Button`
+    t =    39.76s Find the "file-transfer-status" StaticText
+    t =    40.82s     Find the "file-transfer-status" StaticText (retry 1)
+    t =    41.89s     Find the "file-transfer-status" StaticText (retry 2)
+    t =    41.96s     Collecting debug information to assist test failure triage
+    t =    41.96s         Requesting snapshot of accessibility hierarchy for app with pid 54547
+    t =    42.05s     Requesting snapshot of accessibility hierarchy for app with pid 54547
+    t =    42.14s     Find: Descendants matching type StaticText
+    t =    42.14s     Find: Elements matching predicate '"file-transfer-status" IN identifiers'
+    t =    42.14s     Requesting snapshot of accessibility hierarchy for app with pid 54547
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/01_sweet_bonanza/02_sweet_factory/Tests/SyrupChecks.swift:288: error: -[SyrupChecks.Yx testRestoreExportAndNarrowPacker] : Failed to get matching snapshot: No matches found for Elements matching predicate '"file-transfer-status" IN identifiers' from input {(
+    StaticText, label: 'Settings',
+    StaticText, label: 'Sound',
+    StaticText, label: 'Reminders',
+    StaticText, label: 'Get a gentle reminder when a parcel is ready and when Sweet Week begins.',
+    StaticText, label: 'Reminders are off',
+    StaticText, label: 'Choose your factory',
+    StaticText, label: 'Review the imported save before replacing the one on this device. Coins and stock stay separate.',
+    StaticText, label: 'This device: 139 coins · Delivered: 0',
+    StaticText, label: 'Imported save: 126 coins · Delivered: 0',
+    StaticText, label: 'Stored on this device',
+    StaticText, label: 'Sound effects',
+    StaticText, label: 'Workshop music',
+    StaticText, label: 'Local reminders',
+    StaticText, label: 'Sweet Factory',
+    StaticText, label: 'A little sweetness, always growing',
+    StaticText, label: 'Factory coins',
+    StaticText, label: 'Coins / minute',
+    StaticText, label: '139',
+    StaticText, label: '33',
+    StaticText, label: 'THE CANDY FLOOR',
+    StaticText, label: 'Running',
+    StaticText, label: 'Good things take a little time.',
+    StaticText, label: 'Your factory keeps working while you’re away.',
+    StaticText, label: 'Production lines',
+    StaticText, label: 'On the shelf',
+    StaticText, label: 'Sweet Week',
+    StaticText, label: 'Now open',
+    StaticText, label: 'A fresh collection challenge on days 1–7 of each month (UTC).',
+    StaticText, label: 'Make 120 sweets · 3/120',
+    StaticText, label: 'Deliver 3 orders · 0/3',
+    StaticText, label: 'Factory coins stay in this game and are used for upgrades and decorations.',
+    StaticText, label: 'Jelly contracts',
+    StaticText, label: '🍬',
+    StaticText, label: '🍬',
+    StaticText, label: '🍬',
+    StaticText, label: '🍬',
+    StaticText, label: 'Line 1',
+    StaticText, label: 'Berry jelly',
+    StaticText, label: 'Cooling',
+    StaticText, label: '2 sec',
+    StaticText, label: 'Change recipe'
+)}
+Possibly caused by runtime issues:
+Automation type mismatch: computed Other from legacy attributes vs StaticText from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 48;
+    "XC_kAXXCAttributeElementBaseType" = UILabel;
+    "XC_kAXXCAttributeElementType" = UILabel;
+    "XC_kAXXCAttributeTraits" = 8590000128;
+}
+See test report attachments for more detail.
+    t =    42.45s Tear Down
+Test Case '-[SyrupChecks.Yx testRestoreExportAndNarrowPacker]' failed (42.705 seconds).
+Test Suite 'Yx' failed at 2026-12-02 06:42:04.198.
+	 Executed 1 test, with 1 failure (0 unexpected) in 42.705 (42.708) seconds
+Test Suite 'SyrupChecks.xctest' failed at 2026-12-02 06:42:04.199.
+	 Executed 1 test, with 1 failure (0 unexpected) in 42.705 (42.708) seconds
+Test Suite 'Selected tests' failed at 2026-12-02 06:42:04.199.
+	 Executed 1 test, with 1 failure (0 unexpected) in 42.705 (42.709) seconds
+2026-12-02 06:42:04.534 xcodebuild[54342:50470842]  IDETestOperationsObserverDebug: Failure collecting diagnostics from simulator: Process exited with error 72:
+ xcrun: error: unable to find utility "simctl", not a developer tool or in PATH
+
+2026-12-02 06:42:04.537 xcodebuild[54342:50469299] [MT] IDETestOperationsObserverDebug: 57.173 elapsed -- Testing started completed.
+2026-12-02 06:42:04.538 xcodebuild[54342:50469299] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-02 06:42:04.538 xcodebuild[54342:50469299] [MT] IDETestOperationsObserverDebug: 57.173 sec, +57.173 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/01_sweet_bonanza/02_sweet_factory/QA/diorama/iPhone-narrow-restore.xcresult
+
+Failing tests:
+	Yx.testRestoreExportAndNarrowPacker()
+
+** TEST EXECUTE FAILED **
+
+Testing started

@@ -1,0 +1,19 @@
+Test Suite 'Yx' started at 2026-11-15 12:43:46.270.
+Test Case '-[LedgerChecks.Yx testBackwardClockCannotRestartProductionOrSpend]' started.
+Test Case '-[LedgerChecks.Yx testBackwardClockCannotRestartProductionOrSpend]' passed (0.009 seconds).
+Test Case '-[LedgerChecks.Yx testDailySeasonAndSaveRoundTrip]' started.
+Test Case '-[LedgerChecks.Yx testDailySeasonAndSaveRoundTrip]' passed (0.004 seconds).
+Test Case '-[LedgerChecks.Yx testExpiredParcelRefundsReservedSweets]' started.
+Test Case '-[LedgerChecks.Yx testExpiredParcelRefundsReservedSweets]' passed (0.000 seconds).
+Test Case '-[LedgerChecks.Yx testFrequentAndOfflineTicksAgree]' started.
+Test Case '-[LedgerChecks.Yx testFrequentAndOfflineTicksAgree]' passed (0.008 seconds).
+Test Case '-[LedgerChecks.Yx testMergesUnlockAllRecipesAndRespectStock]' started.
+Test Case '-[LedgerChecks.Yx testMergesUnlockAllRecipesAndRespectStock]' passed (0.190 seconds).
+Test Case '-[LedgerChecks.Yx testPackingQueueDeadlinesAndNoDuplicateDelivery]' started.
+Test Case '-[LedgerChecks.Yx testPackingQueueDeadlinesAndNoDuplicateDelivery]' passed (0.001 seconds).
+Test Case '-[LedgerChecks.Yx testProductionIsExactAndIdempotent]' started.
+Test Case '-[LedgerChecks.Yx testProductionIsExactAndIdempotent]' passed (0.001 seconds).
+Test Case '-[LedgerChecks.Yx testUpgradesChargeOnceAndUseOldRateFirst]' started.
+Test Case '-[LedgerChecks.Yx testUpgradesChargeOnceAndUseOldRateFirst]' passed (0.001 seconds).
+Test Suite 'Yx' passed at 2026-11-15 12:43:46.489.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.213 (0.219) seconds
