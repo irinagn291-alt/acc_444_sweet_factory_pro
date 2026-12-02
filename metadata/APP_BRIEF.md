@@ -1,4 +1,4 @@
-<!-- gf-brief source=ed47afc68cc3e22e9e15da63979f176bd1c2e280b80095694f056a984ea20039 written=2026-12-02T23:51:14+03:00 -->
+<!-- gf-brief source=0410c8b1f58075ff31998dfc57de2186563450873a1f8957043fd6815e6af8fa written=2026-12-02T23:55:29+03:00 -->
 # Sweet Factory
 
 ## What it is
