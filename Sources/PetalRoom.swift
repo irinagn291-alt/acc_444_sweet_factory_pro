@@ -25,13 +25,15 @@ let paper = Color(red:1,green:0.965,blue:0.984)
 
     var body: some Scene {
         WindowGroup {
-            launchContent
+            WebLaunchView { _ in
+                launchContent
                 .environment(\.locale, sweetFactoryLocale)
                 .preferredColorScheme(.light)
                 .onChange(of: phase) { _, next in
                     if next == .active { b.returning() }
                     else if next == .background { b.leaving() }
                 }
+            }
         }
     }
 
@@ -69,6 +71,7 @@ let paper = Color(red:1,green:0.965,blue:0.984)
 }
 
 struct Pn: View {
+ @Environment(\.nativeLaunchLink) private var nativeLaunchLink
     @ObservedObject var b: Bz
     @Binding var showFirstOrder: Bool
     @State var tab = 0
@@ -107,7 +110,7 @@ struct Pn: View {
             page("Orders",subtitle:"Made with care. Delivered with a smile.") { orders }.tabItem { Label(lx("Orders"),systemImage:"shippingbox.fill") }.tag(2)
             page("Recipe chest",subtitle:"Merge two sweets. Discover something new.") { recipes }.tabItem { Label(lx("Recipes"),systemImage:"book.closed.fill") }.tag(3)
         }.tint(ink).onReceive(clock) { _ in b.tick() }
-        .onOpenURL { url in if url.host == "orders" { tab = 2 } }
+        .onChange(of: nativeLaunchLink, initial: true) { _, event in if event?.url.host == "orders" { tab = 2 } }
         .fullScreenCover(isPresented: $showFirstOrder) {
             NavigationStack {
                 JellyContractRoom(store: b, contract: JellyContract.campaign[0][0])
