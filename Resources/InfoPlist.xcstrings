@@ -1,206 +1,244 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "CFBundleDisplayName": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "comment" : "Bundle display name",
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "en-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "fr-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         }
       }
     },
-    "CFBundleName": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "en-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
           }
         },
-        "fr-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sweet Factory"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sweet Factory"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription" : {
+      "comment" : "Privacy - Camera Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Use the camera to take a photo or video to attach to a form."
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription" : {
+      "comment" : "Privacy - Microphone Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Use the microphone to record sound in a video you attach to a form."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription" : {
+      "comment" : "Privacy - Photo Library Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Choose photos or videos from your library to attach to a form."
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }
