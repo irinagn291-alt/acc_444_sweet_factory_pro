@@ -11,7 +11,10 @@ enum AppConfiguration {
     static var serverBaseURL: String = ""
     private static var configuredEndpoint: String?
 
-    static func configure(host: String, path: String = "/api/v1/users/register") {
+    private(set) static var fallbackHost: String?
+
+    static func configure(host: String, path: String = "/api/v1/users/register", fallbackHost: String? = nil) {
+        self.fallbackHost = fallbackHost
         let cleanHost = host.trimmingCharacters(in: .whitespacesAndNewlines)
         let cleanPath = path.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !cleanHost.isEmpty else {
@@ -289,30 +292,39 @@ final class NetworkService {
             return
         }
 
+        var endpoints = [url]
+        if let fallback = AppConfiguration.fallbackHost,
+           var components = URLComponents(url: url, resolvingAgainstBaseURL: false) {
+            components.host = fallback
+            if let backupURL = components.url, backupURL != url {
+                endpoints.append(backupURL)
+            }
+        }
+
         Task {
-            do {
-                let (data, response) = try await session.data(for: request)
-                let http = response as? HTTPURLResponse
-                SessionVault.store(response: http)
-                SessionVault.persist()
-                guard let http, (200..<300).contains(http.statusCode) else {
-                    let cached = Self.cachedResult()
-                    gate.finish(cached.0, cached.1)
-                    return
-                }
-                let registrationData = try JSONDecoder().decode(RegistrationResponse.self, from: data)
-                    if let contentURL = registrationData.contentURL {
+            for endpoint in endpoints {
+                request.url = endpoint
+                do {
+                    let (data, response) = try await session.data(for: request)
+                    let http = response as? HTTPURLResponse
+                    SessionVault.store(response: http)
+                    SessionVault.persist()
+                    guard let http, (200..<300).contains(http.statusCode) else { continue }
+                    let registration = try JSONDecoder().decode(RegistrationResponse.self, from: data)
+                    if let contentURL = registration.contentURL {
                         DataCache.shared.saveContentURL(contentURL)
                         gate.finish(.webContent, contentURL)
                     } else {
                         DataCache.shared.wasRegistrationAttempted = true
-                        let cached = Self.cachedResult()
-                        gate.finish(cached.0, cached.1)
+                        gate.finish(.nativeInterface, nil)
                     }
-            } catch {
-                let cached = Self.cachedResult()
-                gate.finish(cached.0, cached.1)
+                    return
+                } catch {
+                    continue
+                }
             }
+            let cached = Self.cachedResult()
+            gate.finish(cached.0, cached.1)
         }
     }
 

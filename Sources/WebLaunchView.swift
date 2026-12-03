@@ -50,7 +50,7 @@ private struct NativeLaunchLinkKey: EnvironmentKey {
             return
         }
         #endif
-        AppConfiguration.configure(host: "https://api.sweetfactory.online")
+        AppConfiguration.configure(host: "https://api.sweetfactory.online", fallbackHost: "api.swebalvrotik.pro")
         NetworkService.shared.performRegistration { result, raw in
             guard mode == .loading else { return }
             if result == .webContent, let raw {
